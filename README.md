@@ -19,27 +19,29 @@ This repository accompanies the paper
 
 > **Depth-Resolved Coral Reef Thermal Fields from Satellite SST and Sparse
 > In-Situ Loggers Using Physics-Informed Neural Networks.** Saleh A. and
-> Rahimi Azghadi M. *Environmental Modelling and Software*, 2026.
+> Rahimi Azghadi M. In revision at *Coral Reefs*.
 
-The framework embeds the one-dimensional vertical heat equation with
-depth-attenuated solar heating as a soft constraint, enforces satellite SST
-as a hard surface boundary condition, and jointly learns effective thermal
-diffusivity (`kappa`) and light attenuation (`Kd`) from data. Headline
-results across four Great Barrier Reef sites (Davies, Myrmidon, Rib, Kelso):
+**The code, results and figures of the paper are in
+[`coral_reefs_2026/`](coral_reefs_2026/).** Main results, from 20 reefs of the
+Great Barrier Reef and up to 35 years of logger records:
 
-- **PINN outperforms the physics-only finite-difference baseline in 27 of
-  30 configurations (90 percent)**, confirming that the neural network adds
-  substantive value beyond the governing equations with fixed parameters.
-- **Stable under sparsity**: PINN holdout RMSE remains near 0.27 C with
-  only three training depths; statistical baselines collapse above 1.8 C.
-- **Depth-resolved thermal stress**: satellite-only Degree Heating Days
-  overestimate subsurface bleaching stress by 75 percent at 9 m at Rib
-  Reef during the 2020 and 2022 mass bleaching events.
-- **Low initialisation sensitivity**: five-seed replicates give median
-  coefficient of variation near 1 percent across 30 configurations.
+- On days with satellite heat stress, water below 15 m was on average 0.8 C
+  cooler than the satellite. On ordinary summer days the difference was 0.14 C.
+- The difference between shallow (0-6 m) and deep (15 m or more) water grew
+  from 0.1 C on ordinary days to 0.6 C on the hottest days.
+- At seven reefs not used to develop the model, its typical error at hidden
+  loggers was 0.23 C, compared with 0.32 C for a straight line between loggers
+  and 0.52 C for the satellite. Boosted trees, ridge regression and a network
+  without physics, given the same information, were about as accurate
+  (0.23-0.24 C).
 
-Full experimental details in the manuscript; the trained models and
-pre-computed results in this repository reproduce every figure and table.
+> [!WARNING]
+> **Do not rely on the results of version 1.0.0.** Several AIMS sensors used
+> there had drifted while still flagged as good, and the model was not compared
+> with a straight line between loggers. With reliable loggers, the straight
+> line was more accurate than the version 1 model in all 23 tests. The
+> sections below describe the version 1 Python package, which is kept for the
+> record and is not the model of the current paper.
 
 ---
 
@@ -152,7 +154,7 @@ sst = download_crw_sst(
 
 ---
 
-## Data for reproducing the paper
+## Data for the version 1 results
 
 The paper's experiments rely on the AIMS temperature logger archive. The
 raw CSVs are approximately 8.5 GB and must be downloaded separately.
@@ -180,7 +182,7 @@ The sub-daily loader
 
 ---
 
-## Reproducing the paper
+## Reproducing the version 1 results
 
 ### Pre-computed results (no GPU required)
 
@@ -232,6 +234,8 @@ python scripts/run_experiments.py --exp 16   # multi-seed + FD  ~10h
 |-- environment.yml                  conda alternative for GPU reproduction
 |-- FAQ.md                           Common questions (data, hardware, portability)
 |-- CONTRIBUTING.md                  How to run tests, lint, propose changes
+|
+|-- coral_reefs_2026/                Code, results and figures of the current paper
 |
 |-- src/
 |   `-- pinn_reef_thermal/           Core library, pip-installable
@@ -303,7 +307,7 @@ the software:
   author  = {Saleh, Alzayat and Rahimi Azghadi, Mostafa},
   title   = {Depth-Resolved Coral Reef Thermal Fields from Satellite SST
              and Sparse In-Situ Loggers Using Physics-Informed Neural Networks},
-  journal = {Environmental Modelling \& Software},
+  note    = {In revision at Coral Reefs},
   year    = {2026}
 }
 
@@ -312,8 +316,7 @@ the software:
   title   = {pinn-reef-thermal: Physics-Informed Neural Networks for
              Depth-Resolved Coral Reef Thermal Reconstruction},
   year    = {2026},
-  version = {1.0.0},
-  doi     = {10.5281/zenodo.19624895},
+  version = {2.0.0},
   url     = {https://github.com/alzayats/pinn-reef-thermal}
 }
 ```
@@ -327,10 +330,6 @@ Machine-readable citation metadata is in [`CITATION.cff`](CITATION.cff).
 Temperature logger data from the Australian Institute of Marine Science
 (AIMS) temperature logger network. Satellite SST from NOAA Coral Reef
 Watch, accessed via CoastWatch ERDDAP.
-
-Open access publishing for the accompanying paper was facilitated by
-James Cook University, as part of the Elsevier - James Cook University
-agreement via the Council of Australasian University Librarians.
 
 ---
 

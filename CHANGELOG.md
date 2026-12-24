@@ -5,6 +5,24 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - 2026-12-24
+
+### Added
+
+- `coral_reefs_2026/`: data checks, analyses, model, final test, tables and
+  figures of the current manuscript (20 reefs, in revision at *Coral Reefs*),
+  with saved results and one script that runs every step.
+
+### Known problems in 1.0.0
+
+- Four sensors (Myrmidon Reef at 4.7, 7.3 and 14.7 m, Rib Reef at 6 m) drifted
+  by about 1.5 to 2.9 C while flagged as good. Every test in which the model
+  was better than all other methods used one of the drifting Myrmidon sensors.
+- The model was not compared with a straight line between loggers. On the 23
+  tests with reliable loggers, the straight line was more accurate in all 23.
+
+The version 1 package in `src/` is unchanged apart from its version number.
+
 ## [1.0.0] - 2026-04-17
 
 Initial public release accompanying the Environmental Modelling and Software

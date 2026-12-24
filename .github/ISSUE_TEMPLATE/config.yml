@@ -2,7 +2,7 @@ blank_issues_enabled: false
 contact_links:
   - name: Preprint and paper
     url: https://github.com/alzayats/pinn-reef-thermal#citation
-    about: The accompanying Environmental Modelling and Software paper is the authoritative scientific reference.
+    about: The accompanying paper is the authoritative scientific reference.
   - name: API documentation
     url: https://alzayats.github.io/pinn-reef-thermal/
     about: Auto-generated docs for every public function and class.

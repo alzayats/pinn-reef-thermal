@@ -1,7 +1,7 @@
 # Contributing to pinn-reef-thermal
 
 Thank you for considering a contribution. This project ships the research
-code accompanying an Environmental Modelling and Software submission, so
+code accompanying a journal manuscript, so
 stability and reproducibility of the version-1 results take precedence over
 aggressive refactoring. Bug fixes, documentation improvements, new
 examples, and carefully-scoped features are all welcome.

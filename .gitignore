@@ -23,3 +23,8 @@ outputs/
 site/
 examples/synthetic_depth_profile.png
 uv.lock
+coral_reefs_2026/data/*
+!coral_reefs_2026/data/new_reefs/
+coral_reefs_2026/data/new_reefs/*
+!coral_reefs_2026/data/new_reefs/deployments.json
+!coral_reefs_2026/data/new_reefs/*.csv

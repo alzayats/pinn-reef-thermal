@@ -90,7 +90,7 @@ from .physics import ReefThermalPhysics
 from .pinn import ReefPINN
 from .train import fit_pinn
 
-__version__ = "1.0.0"
+__version__ = "2.0.0"
 
 # Alias exposing the brief's public API name. Kept after imports so ruff does
 # not complain about mid-module assignment, and near the end of the file so
