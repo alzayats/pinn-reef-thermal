@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.0] - 2026-12-31
+
+### Added
+
+- `coral_reefs_2026/`: comparisons with moorings, with loggers at 10 and 40 m,
+  and with bleaching surveys of 1998-2022; effect of wind; heat stress by reef;
+  test results by reef and setting; the matching tables and figures.
+
+### Changed
+
+- Logger records with a constant offset, found by comparing loggers with each
+  other in winter, are now left out of the measured results. The records are
+  listed in `exp39_bleaching_depth.py`. The model and its final test are
+  unchanged.
+- New figures, numbered as in the paper.
+
 ## [2.0.0] - 2026-12-24
 
 ### Added

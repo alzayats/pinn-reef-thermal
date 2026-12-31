@@ -1,52 +1,52 @@
-reefs 20 logger-days 315428 1991-10-21 2026-11-12 depths 0.6 25.4
+reefs 20 logger-days 313074 1991-10-21 2026-11-12 depths 0.6 25.4
 
 A. logger minus satellite, mean of reefs
 bin                                      0-3                      3-6                     6-10                    15-26
 when                                                                                                                   
-Dec-Apr, SST<=MMM     -0.01 [-0.08,0.07] n19   -0.04 [-0.12,0.06] n16   -0.02 [-0.09,0.06] n19  -0.14 [-0.23,-0.04] n10
-Dec-Apr, SST>=MMM+1  -0.14 [-0.26,-0.03] n19  -0.23 [-0.41,-0.07] n15  -0.35 [-0.47,-0.22] n17  -0.79 [-1.02,-0.56] n10
-Dec-Feb               -0.05 [-0.14,0.05] n19   -0.10 [-0.22,0.01] n16  -0.11 [-0.20,-0.01] n19  -0.40 [-0.54,-0.26] n10
-Jun-Aug              -0.13 [-0.21,-0.06] n19  -0.16 [-0.26,-0.06] n16  -0.11 [-0.21,-0.02] n19   -0.08 [-0.16,0.02] n10
-whole year           -0.06 [-0.13,-0.00] n19  -0.08 [-0.17,-0.00] n16  -0.08 [-0.15,-0.01] n19  -0.19 [-0.26,-0.11] n10
+Dec-Apr, SST<=MMM     -0.01 [-0.08,0.05] n19   -0.04 [-0.12,0.06] n16   -0.02 [-0.09,0.05] n19  -0.16 [-0.24,-0.08] n10
+Dec-Apr, SST>=MMM+1  -0.16 [-0.27,-0.04] n19  -0.23 [-0.41,-0.07] n15  -0.37 [-0.49,-0.24] n17  -0.84 [-1.08,-0.62] n10
+Dec-Feb               -0.05 [-0.14,0.03] n19   -0.10 [-0.22,0.01] n16  -0.12 [-0.21,-0.01] n19  -0.42 [-0.54,-0.29] n10
+Jun-Aug              -0.14 [-0.21,-0.07] n19  -0.16 [-0.26,-0.06] n16  -0.12 [-0.21,-0.03] n19   -0.09 [-0.18,0.00] n10
+whole year           -0.07 [-0.14,-0.01] n19  -0.08 [-0.17,-0.00] n16  -0.08 [-0.15,-0.01] n19  -0.21 [-0.27,-0.15] n10
 
 B. gap between shallow and deep loggers, same days, Dec-Apr
           pair                             group  mean    lo   hi  reefs  summers
-0-6 vs 15-26 m                       SST-MMM 0-1  0.23  0.15 0.31      9       95
-0-6 vs 15-26 m                     SST-MMM 1-1.5  0.42  0.25 0.60      9       57
-0-6 vs 15-26 m                       SST-MMM <=0  0.11  0.05 0.18      9      101
-0-6 vs 15-26 m                     SST-MMM >=1.5  0.62  0.27 1.07      9       17
-0-6 vs 15-26 m     extra 0-1 vs <=0, same summer  0.11  0.06 0.17      9       94
-0-6 vs 15-26 m   extra 1-1.5 vs <=0, same summer  0.32  0.17 0.52      9       56
-0-6 vs 15-26 m   extra >=1.5 vs <=0, same summer  0.45  0.16 0.91      9       17
-0-6 vs 15-26 m extra >=1.5 vs 1-1.5, same summer  0.10 -0.01 0.24      9       17
-0-6 vs 15-26 m            Jan-Mar, other summers  0.22  0.14 0.31      9       72
-0-6 vs 15-26 m   Jan-Mar, mass bleaching summers  0.24  0.13 0.36      7       23
-0-6 vs 15-26 m mass minus other, reefs with both  0.05 -0.00 0.10      7       88
- 0-4 vs 6-10 m                       SST-MMM 0-1  0.11  0.07 0.16     17      171
- 0-4 vs 6-10 m                     SST-MMM 1-1.5  0.20  0.14 0.26     16      103
- 0-4 vs 6-10 m                       SST-MMM <=0  0.05  0.02 0.08     17      184
- 0-4 vs 6-10 m                     SST-MMM >=1.5  0.25  0.14 0.37     14       36
- 0-4 vs 6-10 m     extra 0-1 vs <=0, same summer  0.06  0.03 0.08     17      169
- 0-4 vs 6-10 m   extra 1-1.5 vs <=0, same summer  0.14  0.10 0.20     16      102
- 0-4 vs 6-10 m   extra >=1.5 vs <=0, same summer  0.19  0.10 0.30     14       35
+0-6 vs 15-26 m                       SST-MMM 0-1  0.23  0.15 0.32      9       92
+0-6 vs 15-26 m                     SST-MMM 1-1.5  0.42  0.25 0.62      9       54
+0-6 vs 15-26 m                       SST-MMM <=0  0.11  0.05 0.19      9       98
+0-6 vs 15-26 m                     SST-MMM >=1.5  0.60  0.25 1.07      9       16
+0-6 vs 15-26 m     extra 0-1 vs <=0, same summer  0.11  0.06 0.17      9       91
+0-6 vs 15-26 m   extra 1-1.5 vs <=0, same summer  0.33  0.18 0.52      9       53
+0-6 vs 15-26 m   extra >=1.5 vs <=0, same summer  0.46  0.16 0.91      9       16
+0-6 vs 15-26 m extra >=1.5 vs 1-1.5, same summer  0.11 -0.01 0.25      9       16
+0-6 vs 15-26 m            Jan-Mar, other summers  0.22  0.14 0.31      9       70
+0-6 vs 15-26 m   Jan-Mar, mass bleaching summers  0.23  0.11 0.35      7       22
+0-6 vs 15-26 m mass minus other, reefs with both  0.04 -0.01 0.09      7       85
+ 0-4 vs 6-10 m                       SST-MMM 0-1  0.11  0.07 0.16     17      169
+ 0-4 vs 6-10 m                     SST-MMM 1-1.5  0.20  0.14 0.26     16      101
+ 0-4 vs 6-10 m                       SST-MMM <=0  0.05  0.02 0.08     17      182
+ 0-4 vs 6-10 m                     SST-MMM >=1.5  0.25  0.13 0.37     14       36
+ 0-4 vs 6-10 m     extra 0-1 vs <=0, same summer  0.05  0.03 0.08     17      167
+ 0-4 vs 6-10 m   extra 1-1.5 vs <=0, same summer  0.14  0.10 0.19     16      100
+ 0-4 vs 6-10 m   extra >=1.5 vs <=0, same summer  0.19  0.10 0.31     14       35
  0-4 vs 6-10 m extra >=1.5 vs 1-1.5, same summer  0.08  0.03 0.14     14       35
- 0-4 vs 6-10 m            Jan-Mar, other summers  0.11  0.06 0.15     16      114
+ 0-4 vs 6-10 m            Jan-Mar, other summers  0.11  0.06 0.16     16      112
  0-4 vs 6-10 m   Jan-Mar, mass bleaching summers  0.11  0.07 0.15     15       48
- 0-4 vs 6-10 m mass minus other, reefs with both -0.00 -0.03 0.03     14      153
+ 0-4 vs 6-10 m mass minus other, reefs with both -0.00 -0.03 0.03     14      151
 
 C. warm anomaly at depth per 1 C of satellite anomaly (28-day means, Dec-Apr, each series against its own month-by-month mean over the same days)
   bin  slope   lo   hi    r  reefs  warm_sat  warm_logger  warm_n
-  0-3   0.95 0.90 1.01 0.90     18      0.97         0.93      75
-15-26   0.79 0.69 0.91 0.78      9      0.86         0.72      33
-  3-6   1.01 0.92 1.09 0.89     12      1.03         1.06      86
- 6-10   0.91 0.83 0.98 0.87     15      0.90         0.80      72
+  0-3   0.95 0.89 1.01 0.91     18      0.97         0.94      75
+15-26   0.77 0.68 0.87 0.82      9      0.87         0.74      33
+  3-6   1.01 0.92 1.10 0.89     12      1.03         1.06      86
+ 6-10   0.90 0.83 0.98 0.89     15      0.90         0.81      72
 
 D. peak degree heating weeks per summer, same days at every depth, 9 reefs
-offsets {'sh': {'davies_reef': -0.07, 'east_cay': -0.09, 'kelso_reef': 0.35, 'lagoon_reef': -0.07, 'myrmidon_reef': 0.1, 'raine_island': -0.09, 'rib_reef': -0.11, 'sand_bank_no7': -0.24, 'turner_cay': -0.0}, 'dp': {'davies_reef': -0.14, 'east_cay': -0.14, 'kelso_reef': 0.09, 'lagoon_reef': -0.29, 'myrmidon_reef': 0.05, 'raine_island': -0.32, 'rib_reef': -0.2, 'sand_bank_no7': -0.28, 'turner_cay': -0.15}}
-reef-summers 80 with satellite DHW >= 1: 38 reefs 9
-mean of reefs {'sat': 3.27, 'sh': 1.83, 'dp': 0.59, 'sh_adj': 1.99, 'dp_adj': 1.13} 
->=4: {'sat': 12, 'sh': 4, 'dp': 2, 'sh_adj': 9, 'dp_adj': 4} 
-deep<shallow fixed 35 adjusted 27
+offsets {'sh': {'davies_reef': -0.07, 'east_cay': -0.1, 'kelso_reef': 0.15, 'lagoon_reef': -0.07, 'myrmidon_reef': 0.1, 'raine_island': -0.09, 'rib_reef': -0.11, 'sand_bank_no7': -0.24, 'turner_cay': -0.0}, 'dp': {'davies_reef': -0.14, 'east_cay': -0.13, 'kelso_reef': -0.12, 'lagoon_reef': -0.29, 'myrmidon_reef': 0.05, 'raine_island': -0.32, 'rib_reef': -0.2, 'sand_bank_no7': -0.28, 'turner_cay': -0.15}}
+reef-summers 78 with satellite DHW >= 1: 37 reefs 9
+mean of reefs {'sat': 3.27, 'sh': 1.81, 'dp': 0.61, 'sh_adj': 2.04, 'dp_adj': 1.17} 
+>=4: {'sat': 12, 'sh': 4, 'dp': 2, 'sh_adj': 8, 'dp_adj': 4} 
+deep<shallow fixed 34 adjusted 28
          reef  summer  days  sat  sh  dp  sh_adj  dp_adj
   davies_reef    2013   151  1.2 0.6 0.0     1.0     0.0
   davies_reef    2015   151  2.5 0.3 0.0     0.3     0.0
@@ -57,17 +57,16 @@ deep<shallow fixed 35 adjusted 27
   davies_reef    2023   148  1.3 0.5 0.1     0.5     0.9
   davies_reef    2024   142  4.1 2.5 0.9     2.8     2.2
   davies_reef    2025   143  4.9 3.4 2.2     4.2     2.8
-     east_cay    1998   151  1.1 0.6 0.4     1.0     1.4
-     east_cay    2002   151  3.5 3.8 0.0     4.2     0.1
+     east_cay    1998   151  1.1 0.6 0.4     1.0     1.2
      east_cay    2004   152  2.7 1.4 0.6     2.1     1.3
-     east_cay    2017   145  1.8 2.0 0.3     2.8     1.6
-     east_cay    2020   152  4.8 3.2 1.8     4.5     4.0
-     east_cay    2024   151  7.7 5.0 4.3     6.4     6.6
+     east_cay    2017   145  1.8 2.0 0.3     2.8     1.4
+     east_cay    2020   152  4.8 3.2 1.8     4.7     3.5
+     east_cay    2024   151  7.7 5.0 4.3     6.7     6.5
      east_cay    2025   145  1.6 0.7 0.0     0.7     0.3
    kelso_reef    2001   151  2.0 0.0 0.0     0.0     0.0
-   kelso_reef    2004   149  1.9 2.2 0.3     1.1     0.0
-   kelso_reef    2013   141  1.8 1.7 0.0     0.6     0.0
-   kelso_reef    2015   150  2.9 2.1 0.0     0.0     0.0
+   kelso_reef    2004   149  1.9 2.2 0.3     1.8     0.5
+   kelso_reef    2013   141  1.8 1.7 0.0     1.0     0.0
+   kelso_reef    2015   150  2.9 2.1 0.0     1.1     0.0
   lagoon_reef    2018   151  1.6 0.6 0.0     0.8     0.0
   lagoon_reef    2020   149  4.0 2.5 0.0     3.3     0.2
   lagoon_reef    2022   151  7.1 2.7 0.6     3.0     1.9

@@ -1,12 +1,12 @@
-main                                   {'mean': 0.36, 'lo': 0.18, 'hi': 0.64, 'reefs': 9.0, 'summers': 52.0} positive 48
-night only (0-6 h)                     {'mean': 0.36, 'lo': 0.19, 'hi': 0.62, 'reefs': 9.0, 'summers': 52.0} positive 47
+main                                   {'mean': 0.37, 'lo': 0.19, 'hi': 0.64, 'reefs': 9.0, 'summers': 49.0} positive 45
+night only (0-6 h)                     {'mean': 0.36, 'lo': 0.19, 'hi': 0.63, 'reefs': 9.0, 'summers': 49.0} positive 45
 5 new reefs, only AIMS flags           {'mean': 0.23, 'lo': 0.11, 'hi': 0.38, 'reefs': 5.0, 'summers': 23.0} positive 22
-5 new reefs, main                      {'mean': 0.23, 'lo': 0.11, 'hi': 0.38, 'reefs': 5.0, 'summers': 22.0} positive 21
-same month and summer                  {'mean': 0.32, 'lo': 0.15, 'hi': 0.55, 'reefs': 9.0, 'summers': 24.0} positive 22
-without Rib                            {'mean': 0.26, 'lo': 0.15, 'hi': 0.38, 'reefs': 8.0, 'summers': 50.0} positive 46
-shallow only 0-3 m                     {'mean': 0.26, 'lo': 0.14, 'hi': 0.39, 'reefs': 8.0, 'summers': 41.0} positive 37
+5 new reefs, main                      {'mean': 0.23, 'lo': 0.11, 'hi': 0.37, 'reefs': 5.0, 'summers': 21.0} positive 20
+same month and summer                  {'mean': 0.33, 'lo': 0.16, 'hi': 0.56, 'reefs': 9.0, 'summers': 23.0} positive 21
+without Rib                            {'mean': 0.27, 'lo': 0.15, 'hi': 0.41, 'reefs': 8.0, 'summers': 47.0} positive 43
+shallow only 0-3 m                     {'mean': 0.27, 'lo': 0.14, 'hi': 0.42, 'reefs': 8.0, 'summers': 38.0} positive 34
 shallow only 4-6 m                     {'mean': 0.25, 'lo': 0.15, 'hi': 0.36, 'reefs': 2.0, 'summers': 18.0} positive 18
-resampling calendar years: mean 0.30 [0.22, 0.42], years 23
-logger minus satellite on heat days chosen by same-day SST {'0-3': -0.14, '15-26': -0.78, '3-6': -0.23, '6-10': -0.35}
-logger minus satellite on heat days chosen by SST 7 days earlier {'0-3': -0.15, '15-26': -0.46, '3-6': -0.17, '6-10': -0.13}
-heat days chosen by SST 7 days earlier {'mean': 0.11, 'lo': 0.01, 'hi': 0.23, 'reefs': 9.0, 'summers': 50.0} positive 27
+resampling calendar years: mean 0.31 [0.22, 0.42], years 23
+logger minus satellite on heat days chosen by same-day SST {'0-3': -0.16, '15-26': -0.84, '3-6': -0.23, '6-10': -0.37}
+logger minus satellite on heat days chosen by SST 7 days earlier {'0-3': -0.16, '15-26': -0.52, '3-6': -0.17, '6-10': -0.15}
+heat days chosen by SST 7 days earlier {'mean': 0.11, 'lo': 0.01, 'hi': 0.23, 'reefs': 9.0, 'summers': 47.0} positive 25

@@ -23,12 +23,16 @@ This repository accompanies the paper
 
 **The code, results and figures of the paper are in
 [`coral_reefs_2026/`](coral_reefs_2026/).** Main results, from 20 reefs of the
-Great Barrier Reef and up to 35 years of logger records:
+Great Barrier Reef and up to 34 years of logger records:
 
 - On days with satellite heat stress, water below 15 m was on average 0.8 C
-  cooler than the satellite. On ordinary summer days the difference was 0.14 C.
+  cooler than the satellite. On ordinary days from December to April the
+  difference was 0.2 C.
 - The difference between shallow (0-6 m) and deep (15 m or more) water grew
-  from 0.1 C on ordinary days to 0.6 C on the hottest days.
+  from 0.1 C on ordinary days to 0.6 C on the hottest days. The size of this
+  relief differed greatly among reefs.
+- Within mass-bleaching events, shallow loggers were a better guide than the
+  satellite to which reefs bleached most.
 - At seven reefs not used to develop the model, its typical error at hidden
   loggers was 0.23 C, compared with 0.32 C for a straight line between loggers
   and 0.52 C for the satellite. Boosted trees, ridge regression and a network
@@ -316,7 +320,7 @@ the software:
   title   = {pinn-reef-thermal: Physics-Informed Neural Networks for
              Depth-Resolved Coral Reef Thermal Reconstruction},
   year    = {2026},
-  version = {2.0.0},
+  version = {2.1.0},
   url     = {https://github.com/alzayats/pinn-reef-thermal}
 }
 ```
@@ -329,7 +333,9 @@ Machine-readable citation metadata is in [`CITATION.cff`](CITATION.cff).
 
 Temperature logger data from the Australian Institute of Marine Science
 (AIMS) temperature logger network. Satellite SST from NOAA Coral Reef
-Watch, accessed via CoastWatch ERDDAP.
+Watch, accessed via ERDDAP servers of CoastWatch and PacIOOS. Sources of the
+mooring, bleaching and weather data are listed in
+[`coral_reefs_2026/README.md`](coral_reefs_2026/README.md).
 
 ---
 

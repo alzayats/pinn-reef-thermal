@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pinn-reef-thermal"
-version = "2.0.0"
+version = "2.1.0"
 description = "Physics-informed neural networks for depth-resolved coral reef thermal field reconstruction from satellite SST and sparse in-situ loggers."
 readme = "README.md"
 license = { file = "LICENSE" }

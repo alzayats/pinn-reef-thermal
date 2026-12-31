@@ -1,0 +1,72 @@
+scored reef-summers 61 with shallow loggers 32 with deep 7
+                    reef  summer       id   km  score  sat   log   dp   sh  coast
+0           raine_island    1998   11-243  1.0      0  2.5   0.6  NaN  NaN   95.0
+2          myrmidon_reef    1998   18-034  1.1      1  0.6   2.9  0.0  2.9  107.7
+3             kelso_reef    1998   18-030  0.0      1  3.7   4.1  NaN  NaN   69.5
+9               east_cay    1998   21-305  2.3      0  1.1   0.6  0.4  0.6  217.2
+13            kelso_reef    2002   18-030  0.0      0  2.2   3.1  NaN  NaN   69.5
+15           john_brewer    2002   18-075  3.5      2  1.9   5.9  NaN  NaN   62.4
+17           davies_reef    2002   18-096  2.0      2  2.7   4.1  NaN  NaN   57.9
+19          geoffrey_bay    2002  19-009c  0.6      2  1.3  12.2  NaN  NaN   11.2
+20              east_cay    2002   21-305  2.3      0  3.5   3.8  NaN  NaN  217.2
+21            turner_cay    2002   21-562  2.3      0  3.7   3.5  1.5  3.5  204.5
+30              rib_reef    2016   18-032  1.5      1  2.2   1.6  NaN  NaN   57.4
+32           davies_reef    2016   18-096  2.0      2  2.3   1.7  1.0  1.7   57.9
+33       havannah_island    2016   18-065  0.8      2  3.3   4.7  NaN  NaN   22.8
+35   north_keppel_island    2016  23-004b  1.7      2  0.5   0.9  NaN  NaN   13.6
+36       one_tree_island    2016  23-055a  1.9      1  0.0   0.0  NaN  NaN   67.0
+42              rib_reef    2017   18-032  1.5      4  7.4   7.3  NaN  NaN   57.4
+43           john_brewer    2017   18-075  3.5      4  5.7   4.3  NaN  NaN   62.4
+44           davies_reef    2017   18-096  2.0      3  4.6   3.6  2.4  3.6   57.9
+45       havannah_island    2017   18-065  0.8      4  8.7   9.3  NaN  NaN   22.8
+47       one_tree_island    2017  23-055a  1.9      1  3.0   0.6  NaN  NaN   67.0
+48           lagoon_reef    2020   12-061  2.1      0  4.0   2.5  0.0  2.5   41.3
+49         sand_bank_no7    2020  13-061c  0.9      0  6.0   0.0  NaN  NaN   40.8
+50           tydeman_cay    2020   13-133  2.4      0  5.7   0.9  NaN  NaN   21.1
+51  snapper_island_north    2020   16-006  1.0      2  4.9   8.5  NaN  NaN    4.2
+52            kelso_reef    2020   18-030  0.0      2  5.4   2.9  NaN  NaN   69.5
+53              rib_reef    2020   18-032  1.5      4  5.1   5.5  NaN  NaN   57.4
+54           john_brewer    2020   18-075  3.5      4  4.0   1.2  NaN  NaN   62.4
+55           davies_reef    2020   18-096  2.0      4  5.2   4.3  3.7  4.3   57.9
+56       havannah_island    2020   18-065  0.8      4  8.2   9.3  NaN  NaN   22.8
+57          geoffrey_bay    2020  19-009c  0.6      3  9.7  15.5  NaN  NaN   11.2
+59   north_keppel_island    2020   23-005  1.1      4  9.1   9.0  NaN  NaN   13.6
+60       one_tree_island    2020  23-055a  1.9      2  5.3   2.7  NaN  NaN   67.0
+   sat              log            
+  mean median size mean median size
+c                                  
+0  3.6    3.6    8  1.9    1.7    8
+1  1.9    2.2    5  1.8    1.6    5
+2  3.1    2.7    9  4.8    4.1    9
+3  7.2    7.2    2  9.5    9.5    2
+4  6.7    6.5    8  6.3    6.4    8
+rho sat 0.49 [0.17 0.72] log 0.63 [0.39 0.81] log-sat [-0.2   0.51]
+auc sat 0.91 [0.79 1.  ] log 0.83 [0.65 0.97] log-sat [-0.25  0.07]
+1998 4 rho sat 0.00 log 0.89
+2002 6 rho sat -0.68 log 0.88
+2016 5 rho sat 0.58 log 0.58
+2017 5 rho sat 0.89 log 0.89
+2020 12 rho sat 0.10 log 0.60
+<15 km 5 rho sat 0.78 log 0.45 {'sat': {False: 2.2, True: 9.4}, 'log': {False: 7.2, True: 12.2}}
+>=15 km 27 rho sat 0.45 log 0.64 {'sat': {False: 3.1, True: 6.1}, 'log': {False: 2.4, True: 5.6}}
+severe cases (>30 %): 10 satellite >=4: 10 logger >=4: 8 | not severe: 22 satellite >=4: 6 logger >=4: 6
+
+deep
+              reef  summer  score  sat   sh   dp
+2   myrmidon_reef    1998      1  0.6  2.9  0.0
+9        east_cay    1998      0  1.1  0.6  0.4
+21     turner_cay    2002      0  3.7  3.5  1.5
+32    davies_reef    2016      2  2.3  1.7  1.0
+44    davies_reef    2017      3  4.6  3.6  2.4
+48    lagoon_reef    2020      0  4.0  2.5  0.0
+55    davies_reef    2020      4  5.2  4.3  3.7
+
+within event: sat 0.14 [-0.34  0.51] log 0.72 [0.39 0.9 ] log-sat 0.59 [0.21 1.01]
+permutation P: sat 0.469 log 0.000
+without Sand Bank and Tydeman 30 [0.2  0.63] overall 0.66 0.58
+same reef only, <=2.5 km 29 [0.23 0.8 ] overall 0.48 0.7
+without 1998, 2002 22 [0.37 0.66] overall 0.46 0.71
+offshore 27 [0.14 0.83] overall 0.45 0.64
+
+all surveyed reefs 4128 {1998: np.float64(0.5), 2002: np.float64(0.49), 2016: np.float64(0.66), 2017: np.float64(0.6), 2020: np.float64(0.37)}
+our reefs, satellite value published with the scores 32 within event 0.15 overall 0.23

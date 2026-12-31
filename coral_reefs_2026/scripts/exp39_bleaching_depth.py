@@ -1,4 +1,4 @@
-"""Measured data only, 20 reefs (cleaned as exp36_data.py). Answers to the editor:
+"""Measured data only, 20 reefs (cleaned as exp36_data.py). Questions answered:
 A logger minus satellite by depth and season;  B shallow-deep gap against heat-stress intensity, and in mass-bleaching vs other summers;
 C are satellite heat anomalies the same at every depth? each depth against its OWN climatology;  D degree heating weeks by depth, NOAA threshold and depth-adjusted threshold.
 Ranges resample reefs, then summers within reefs (days in a summer are not independent)."""
@@ -11,12 +11,17 @@ def one(r):
         if r in e.OLD: h, S = e.original(); h = h[h.reef == r]; s = S[S.reef == r]
         else: s = e.sat(r); h, _ = e.loggers(r, s)
     h = h.assign(day=(h.time + pd.Timedelta(hours=10)).dt.tz_localize(None).dt.floor("D")); D = h.groupby(["depth", "day"]).temperature.agg(T="mean", n="size").reset_index(); return D[D.n >= 20].merge(s[["day", "CRW_SST", "CRW_DHW", "MMM"]].dropna(subset=["CRW_SST"]), on="day").assign(reef=r)
+# constant offsets that the block rule cannot see (exp46_winter_screen.py): > 0.6 C from at least two other loggers in winter, or > 1 C from the reef's usual difference from the satellite for a season (all three Kelso loggers read 1.5 C high between two service visits)
+BAD = [("east_cay", 21.0, "2001-08-18", "2002-08-12"), ("davies_reef", 8.0, "2009-03-06", "2009-12-07"), *[("kelso_reef", z, "2005-01-05", "2006-07-12") for z in (2.0, 7.0, 19.0)], ("geoffrey_bay", 6.0, "2005-10-01", "2005-12-31")]
+def drop_bad(D):
+    for r, z, a, b in BAD: D = D[~((D.reef == r) & (D.depth == z) & D.day.between(a, b))]
+    return D
 def data():
     f = OUT + "daily.pkl"
     if not os.path.exists(f):
         e.original()
         with ProcessPoolExecutor(7) as ex: D = pd.concat(ex.map(one, e.OLD + e.DEV + e.LOCK), ignore_index=True)
-        D["hs"] = D.CRW_SST - D.MMM; D["summer"] = D.day.dt.year + (D.day.dt.month >= 7); D["bin"] = pd.cut(D.depth, BIN, labels=LAB).astype(str); D["hot"] = D.day.dt.month.isin([12, 1, 2, 3, 4]); D.to_pickle(f)
+        D["hs"] = D.CRW_SST - D.MMM; D["summer"] = D.day.dt.year + (D.day.dt.month >= 7); D["bin"] = pd.cut(D.depth, BIN, labels=LAB).astype(str); D["hot"] = D.day.dt.month.isin([12, 1, 2, 3, 4]); D = drop_bad(D); D.to_pickle(f)
     return pd.read_pickle(f)
 def boot(d, v, n=3000):
     """d: one value v per reef and summer -> mean of reef means, 95 % range, reefs, summers"""

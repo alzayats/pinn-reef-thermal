@@ -1,0 +1,21 @@
+all                                loggers all reefs 7 {'satellite': 0.52, 'line': 0.31, 'ridge': 0.24, 'trees': 0.23, 'PINN': 0.23} PINN bias 0.00 sat bias 0.07
+all                                loggers 2   reefs 7 {'satellite': 0.52, 'line': 0.31, 'ridge': 0.24, 'trees': 0.23, 'PINN': 0.23} PINN bias 0.00 sat bias 0.07
+all                                loggers 1   reefs 7 {'satellite': 0.52, 'line': 0.32, 'ridge': 0.24, 'trees': 0.24, 'PINN': 0.24} PINN bias 0.01 sat bias 0.07
+heat-stress hours                  loggers all reefs 7 {'satellite': 0.65, 'line': 0.37, 'ridge': 0.3, 'trees': 0.29, 'PINN': 0.29} PINN bias 0.02 sat bias 0.21
+heat-stress hours                  loggers 2   reefs 7 {'satellite': 0.65, 'line': 0.37, 'ridge': 0.3, 'trees': 0.29, 'PINN': 0.29} PINN bias 0.02 sat bias 0.21
+heat-stress hours                  loggers 1   reefs 7 {'satellite': 0.65, 'line': 0.39, 'ridge': 0.3, 'trees': 0.3, 'PINN': 0.29} PINN bias 0.03 sat bias 0.21
+hidden logger >=15 m               loggers all reefs 3 {'satellite': 0.54, 'line': 0.34, 'ridge': 0.26, 'trees': 0.27, 'PINN': 0.27} PINN bias 0.06 sat bias 0.24
+hidden logger >=15 m               loggers 2   reefs 3 {'satellite': 0.54, 'line': 0.34, 'ridge': 0.26, 'trees': 0.27, 'PINN': 0.27} PINN bias 0.06 sat bias 0.24
+hidden logger >=15 m               loggers 1   reefs 3 {'satellite': 0.54, 'line': 0.36, 'ridge': 0.27, 'trees': 0.28, 'PINN': 0.28} PINN bias 0.06 sat bias 0.24
+hidden >=15 m, heat-stress hours   loggers all reefs 3 {'satellite': 1.03, 'line': 0.47, 'ridge': 0.37, 'trees': 0.37, 'PINN': 0.37} PINN bias 0.11 sat bias 0.87
+hidden >=15 m, heat-stress hours   loggers 2   reefs 3 {'satellite': 1.03, 'line': 0.47, 'ridge': 0.37, 'trees': 0.37, 'PINN': 0.37} PINN bias 0.11 sat bias 0.87
+hidden >=15 m, heat-stress hours   loggers 1   reefs 3 {'satellite': 1.04, 'line': 0.5, 'ridge': 0.37, 'trees': 0.38, 'PINN': 0.37} PINN bias 0.12 sat bias 0.87
+               satellite  line  PINN
+reef                                
+east_cay            0.60  0.31  0.23
+sand_bank_no7       1.05  0.46  0.34
+tydeman_cay         1.46  0.73  0.55
+degree heating weeks at hidden loggers, loggers all, all depths: cases 51 reefs 7 mean {'y': 3.3, 'satellite': 4.4, 'line': 4.0, 'ridge': 3.3, 'trees': 3.5, 'PINN': 3.6} mean abs error {'satellite': np.float64(2.9), 'line': np.float64(1.2), 'ridge': np.float64(0.5), 'trees': np.float64(0.7), 'PINN': np.float64(0.7)}
+degree heating weeks at hidden loggers, loggers all, >=15 m: cases 7 reefs 2 mean {'y': 0.1, 'satellite': 3.0, 'line': 0.6, 'ridge': 0.1, 'trees': 0.1, 'PINN': 0.1} mean abs error {'satellite': np.float64(2.8), 'line': np.float64(0.4), 'ridge': np.float64(0.1), 'trees': np.float64(0.2), 'PINN': np.float64(0.1)}
+degree heating weeks at hidden loggers, loggers 1, all depths: cases 50 reefs 7 mean {'y': 3.3, 'satellite': 4.5, 'line': 3.9, 'ridge': 3.3, 'trees': 3.4, 'PINN': 3.6} mean abs error {'satellite': np.float64(2.9), 'line': np.float64(1.2), 'ridge': np.float64(0.5), 'trees': np.float64(0.6), 'PINN': np.float64(0.7)}
+degree heating weeks at hidden loggers, loggers 1, >=15 m: cases 7 reefs 2 mean {'y': 0.1, 'satellite': 3.0, 'line': 0.6, 'ridge': 0.1, 'trees': 0.1, 'PINN': 0.1} mean abs error {'satellite': np.float64(2.8), 'line': np.float64(0.4), 'ridge': np.float64(0.1), 'trees': np.float64(0.2), 'PINN': np.float64(0.1)}

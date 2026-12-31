@@ -1,4 +1,4 @@
-"""Deployment-level QC against the full CRW record, then the empirical results the editor asked for.
+"""Deployment-level QC against the full CRW record, then the first measured results.
 QC rule (fixed before looking at depth results): split each file into 90-day blocks of (daily logger - SST).
 A block fails if its median departs from the reef's all-logger median for the same quarter by > 0.75 C;
 a file fails entirely if > 25 % of its blocks fail. Quarters with < 3 loggers use the reef's seasonal median."""

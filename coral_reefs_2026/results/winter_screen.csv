@@ -1,0 +1,270 @@
+reef,file,series,depth,n,others,dev
+davies_reef,Davies Reef DAVAWS Water Temperature @1.5m from 1999-06-24 to 2000-10-10 Odyssey (4039).csv,DAVAWS,1.5,158,3,-0.1900579710144914
+davies_reef,Davies Reef DAVAWS Water Temperature @1.5m from 2002-06-17 to 2003-03-29 Odyssey (4127).csv,DAVAWS,1.5,72,3,-0.03448958333333252
+davies_reef,Davies Reef DAVAWS Water Temperature @1.5m from 2003-03-30 to 2004-09-29 Odyssey (4223).csv,DAVAWS,1.5,184,3,-0.13382291666666823
+davies_reef,Davies Reef DAVAWSL1 Water Temperature @3.8m from 2011-12-21 to 2012-11-11 Sensus (4738).csv,DAVAWSL1,3.8,92,10,0.1422884706439369
+davies_reef,Davies Reef DAVAWSL1 Water Temperature @3.9m from 2010-03-03 to 2011-02-26 Sensus (5129).csv,DAVAWSL1,3.9,91,11,0.2143611111111099
+davies_reef,Davies Reef DAVAWSL1 Water Temperature @4.0m from 2018-07-15 to 2019-06-29 Vemco (6661).csv,DAVAWSL1,4.0,72,7,0.08321493055555607
+davies_reef,Davies Reef DAVAWSL1 Water Temperature @4.0m from 2019-06-30 to 2021-01-15 Vemco (7036).csv,DAVAWSL1,4.0,152,7,0.05578190972222252
+davies_reef,Davies Reef DAVAWSL1 Water Temperature @4.4m from 2009-03-06 to 2009-12-07 Odyssey (4437).csv,DAVAWSL1,4.4,92,7,-0.3833027777777769
+davies_reef,Davies Reef DAVAWSL2 Water Temperature @8.0m from 2005-12-22 to 2007-12-19 Odyssey (3929).csv,DAVAWSL2,8.0,182,4,-0.10038333333333327
+davies_reef,Davies Reef DAVAWSL2 Water Temperature @8.0m from 2007-12-20 to 2009-03-04 Odyssey (4236).csv,DAVAWSL2,8.0,92,5,-0.07861041666666324
+davies_reef,Davies Reef DAVAWSL2 Water Temperature @8.0m from 2009-03-06 to 2009-12-07 Odyssey (4447).csv,DAVAWSL2,8.0,92,7,0.7146823263888926
+davies_reef,Davies Reef DAVAWSL2 Water Temperature @8.0m from 2018-07-15 to 2019-06-29 Vemco (6274).csv,DAVAWSL2,8.0,72,7,0.05493854166666878
+davies_reef,Davies Reef DAVAWSL2 Water Temperature @8.0m from 2019-06-30 to 2021-01-15 Vemco (7037).csv,DAVAWSL2,8.0,152,7,0.03335232954545653
+davies_reef,Davies Reef DAVAWSL2 Water Temperature @8.2m from 2011-03-24 to 2011-12-20 Sensus (4762).csv,DAVAWSL2,8.2,92,11,0.09054207070707321
+davies_reef,Davies Reef DAVAWSL2 Water Temperature @8.2m from 2011-12-21 to 2012-11-11 Sensus (5105).csv,DAVAWSL2,8.2,92,10,0.06586382575757632
+davies_reef,Davies Reef DAVAWSL2 Water Temperature @8.3m from 2009-12-17 to 2011-03-18 Sensus (4914).csv,DAVAWSL2,8.3,91,11,0.2228251262626273
+davies_reef,Davies Reef DAVAWSL2 Water Temperature @8.3m from 2014-05-09 to 2015-05-28 Sensus (5904).csv,DAVAWSL2,8.3,92,9,-0.13235156250000024
+davies_reef,Davies Reef DAVAWSL2 Water Temperature @8.4m from 2012-11-12 to 2014-05-08 Sensus (6237).csv,DAVAWSL2,8.4,92,11,0.1708335811237358
+davies_reef,Davies Reef DAVAWSL3 Water Temperature @18.0m from 2007-12-23 to 2009-03-04 Odyssey (4245).csv,DAVAWSL3,18.0,92,5,-0.05131875000000008
+davies_reef,Davies Reef DAVAWSL3 Water Temperature @18.0m from 2009-03-06 to 2009-12-07 Odyssey (4441).csv,DAVAWSL3,18.0,92,7,-0.14316944444444424
+davies_reef,Davies Reef DAVAWSL3 Water Temperature @18.0m from 2018-07-15 to 2019-06-29 Vemco (6649).csv,DAVAWSL3,18.0,72,7,-0.024340277777776365
+davies_reef,Davies Reef DAVAWSL3 Water Temperature @18.0m from 2019-06-30 to 2021-01-15 Vemco (7035).csv,DAVAWSL3,18.0,152,7,0.006032986111110361
+davies_reef,Davies Reef DAVAWSL3 Water Temperature @18.1m from 2011-03-24 to 2011-12-20 Sensus (4679).csv,DAVAWSL3,18.1,92,11,-0.05429824179292986
+davies_reef,Davies Reef DAVAWSL3 Water Temperature @18.1m from 2011-12-21 to 2012-11-11 Sensus (5232).csv,DAVAWSL3,18.1,92,10,-0.12570307291666616
+davies_reef,Davies Reef DAVAWSL3 Water Temperature @18.1m from 2012-11-12 to 2014-05-08 Sensus (5764).csv,DAVAWSL3,18.1,92,11,-0.09447291666666757
+davies_reef,Davies Reef DAVAWSL3 Water Temperature @18.1m from 2014-05-09 to 2015-05-28 Sensus (5097).csv,DAVAWSL3,18.1,92,9,-0.06423559027777692
+davies_reef,Davies Reef DAVCHN3M Water Temperature @3.0m from 2016-03-28 to 2024-03-04 Vemco (7734).csv,DAVCHN3M,3.0,736,5,0.09139611111110924
+davies_reef,Davies Reef DAVFL1 Water Temperature @1.0m from 1998-05-05 to 1999-04-15 Odyssey (3337).csv,DAVFL1,1.0,92,2,-0.07968750000000213
+davies_reef,Davies Reef DAVFL1 Water Temperature @1.0m from 1999-04-16 to 2000-05-11 Odyssey (3925).csv,DAVFL1,1.0,66,2,0.1929218749999997
+davies_reef,Davies Reef DAVFL1 Water Temperature @1.0m from 2000-05-12 to 2001-05-04 Odyssey (3987).csv,DAVFL1,1.0,92,3,0.11233333333333206
+davies_reef,Davies Reef DAVFL1 Water Temperature @1.0m from 2001-05-05 to 2002-02-04 Odyssey (4046).csv,DAVFL1,1.0,92,2,0.01714062499999791
+davies_reef,Davies Reef DAVFL1 Water Temperature @1.0m from 2002-02-05 to 2002-11-10 Odyssey (4139).csv,DAVFL1,1.0,92,3,-0.0339416666666672
+davies_reef,Davies Reef DAVFL1 Water Temperature @1.0m from 2003-03-15 to 2004-04-27 Odyssey (4205).csv,DAVFL1,1.0,92,3,0.035583333333331524
+davies_reef,Davies Reef DAVFL1 Water Temperature @1.0m from 2004-04-28 to 2005-04-25 Odyssey (3773).csv,DAVFL1,1.0,92,3,0.20011562500000046
+davies_reef,Davies Reef DAVFL1 Water Temperature @1.0m from 2005-04-26 to 2007-01-02 Odyssey (3748).csv,DAVFL1,1.0,184,2,0.035546874999999645
+davies_reef,Davies Reef DAVFL1 Water Temperature @1.0m from 2009-03-06 to 2009-12-07 Odyssey (4472).csv,DAVFL1,1.0,90,7,-0.5750517361111118
+davies_reef,Davies Reef DAVFL1 Water Temperature @2.0m from 2015-05-12 to 2016-01-27 Vemco (5049).csv,DAVFL1,2.0,92,12,0.2301939930555541
+davies_reef,Davies Reef DAVFL1 Water Temperature @2.0m from 2015-05-12 to 2017-05-06 Vemco (5987).csv,DAVFL1,2.0,184,8,0.1977831944444457
+davies_reef,Davies Reef DAVFL1 Water Temperature @2.0m from 2017-05-08 to 2019-06-09 Vemco (6544).csv,DAVFL1,2.0,191,4,0.20391006944444712
+davies_reef,Davies Reef DAVFL1 Water Temperature @2.0m from 2019-06-10 to 2023-05-04 Vemco (7563).csv,DAVFL1,2.0,264,7,0.0007423611111132544
+davies_reef,Davies Reef DAVIESCH1 Water Temperature @3.3m from 2015-04-09 to 2015-11-25 Sensus (6515).csv,DAVIESCH1,3.3,92,12,0.019548350694442718
+davies_reef,Davies Reef DAVIESCH2 Water Temperature @6.0m from 2015-04-09 to 2015-11-25 Sensus (6507).csv,DAVIESCH2,6.0,92,12,-0.02519128472222043
+davies_reef,Davies Reef DAVSL1 Water Temperature @7.7m from 2009-03-05 to 2009-12-08 Sensus (4565).csv,DAVSL1,7.7,92,7,0.06349152777777789
+davies_reef,Davies Reef DAVSL1 Water Temperature @8.0m from 1998-05-05 to 1999-04-15 Odyssey (3366).csv,DAVSL1,8.0,92,2,0.11322916666666671
+davies_reef,Davies Reef DAVSL1 Water Temperature @8.0m from 2000-05-12 to 2001-05-04 Odyssey (4052).csv,DAVSL1,8.0,92,3,-0.11337771739130531
+davies_reef,Davies Reef DAVSL1 Water Temperature @8.0m from 2001-05-05 to 2002-02-04 Odyssey (4051).csv,DAVSL1,8.0,92,2,0.05689583333333381
+davies_reef,Davies Reef DAVSL1 Water Temperature @8.0m from 2002-02-05 to 2002-11-10 Odyssey (4167).csv,DAVSL1,8.0,92,3,0.09736770833332997
+davies_reef,Davies Reef DAVSL1 Water Temperature @8.0m from 2003-03-15 to 2004-04-27 Odyssey (4198).csv,DAVSL1,8.0,92,3,-0.00596874999999919
+davies_reef,Davies Reef DAVSL1 Water Temperature @8.0m from 2004-04-28 to 2005-04-25 Odyssey (3805).csv,DAVSL1,8.0,92,3,0.053104166666667396
+davies_reef,Davies Reef DAVSL1 Water Temperature @8.0m from 2005-04-26 to 2007-01-02 Odyssey (3763).csv,DAVSL1,8.0,184,2,0.14642187500000148
+davies_reef,Davies Reef DAVSL1 Water Temperature @8.0m from 2007-05-28 to 2009-03-03 Odyssey (4220).csv,DAVSL1,8.0,182,5,0.20337499999999764
+davies_reef,Davies Reef DAVSL1 Water Temperature @8.0m from 2016-02-04 to 2017-05-06 Vemco (5965).csv,DAVSL1,8.0,92,6,0.22215677083333318
+davies_reef,Davies Reef DAVSL1 Water Temperature @8.0m from 2021-03-29 to 2022-03-04 Vemco (7206).csv,DAVSL1,8.0,92,5,0.22660750000000007
+davies_reef,Davies Reef DAVSL1 Water Temperature @8.0m from 2022-03-05 to 2023-05-04 Vemco (7564).csv,DAVSL1,8.0,92,4,0.22157560763888817
+davies_reef,Davies Reef DAVSL1 Water Temperature @8.0m from 2023-05-05 to 2024-03-03 Vemco (7670).csv,DAVSL1,8.0,92,4,0.2300901041666652
+davies_reef,Davies Reef DAVSL1 Water Temperature @8.0m from 2024-06-02 to 2024-10-20 Vemco (7907).csv,DAVSL1,8.0,83,3,0.24888263888889028
+davies_reef,Davies Reef DAVSL1 Water Temperature @8.4m from 2013-05-21 to 2015-05-01 Sensus (6081).csv,DAVSL1,8.4,184,9,0.3107651388888879
+davies_reef,Davies Reef Sensor Float 1 Water Temperature @.6m from 2009-12-17 to 2016-08-02.csv,Sensor Float 1,0.6,604,11,-0.011753945707070557
+davies_reef,Davies Reef Sensor Float 1 Water Temperature @5m from 2009-12-09 to 2016-07-12.csv,Sensor Float 1,5.0,492,11,0.18789479166666467
+davies_reef,Davies Reef Sensor Float 2 Water Temperature @.6m from 2009-12-17 to 2011-11-23.csv,Sensor Float 2,0.6,157,11,-0.05200513888888736
+davies_reef,Davies Reef Sensor Float 2 Water Temperature @6.5m from 2009-12-09 to 2011-12-31.csv,Sensor Float 2,7.0,112,11,0.16888454861110702
+davies_reef,Davies Reef Sensor Float 3 Water Temperature @.6m from 2009-12-17 to 2012-09-21.csv,Sensor Float 3,0.6,272,11,-0.049100705423800406
+davies_reef,Davies Reef Sensor Float 3 Water Temperature @9.1m from 2009-12-07 to 2014-10-06.csv,Sensor Float 3,9.1,424,11,0.12216109532828234
+davies_reef,Davies Reef Sensor Float 4 Water Temperature @.6m from 2009-12-17 to 2015-11-23.csv,Sensor Float 4,0.6,543,11,-0.08366287878788015
+davies_reef,Davies Reef Sensor Float 4 Water Temperature @10.7m from 2009-12-17 to 2016-01-06.csv,Sensor Float 4,10.8,85,12,0.04533875000000265
+davies_reef,Davies Reef Sensor Float 5 Water Temperature @.6m from 2009-12-17 to 2016-09-13.csv,Sensor Float 5,0.6,377,11,-0.02853377525252654
+davies_reef,Davies Reef Sensor Float 5 Water Temperature @5.2m from 2009-12-17 to 2016-01-28.csv,Sensor Float 5,5.2,198,11,0.05021648674242485
+davies_reef,Davies Reef Weather Station Water Temperature @20m from 2005-12-31 to 2026-03-05.csv,Weather Station,18.5,1823,6,-0.07861111111111185
+davies_reef,Davies Reef Weather Station Water Temperature @4m from 1991-10-18 to 2026-03-05.csv,Weather Station,4.0,2536,4,-0.032502717391304614
+davies_reef,Davies Reef Weather Station Water Temperature @8.5m from 2005-12-31 to 2026-03-06.csv,Weather Station,8.5,1823,6,0.01458333333333428
+east_cay,3284,EASDSL1,21.0,92,2,0.12190972222222207
+east_cay,3286,EASSL1,10.0,92,2,-0.05156249999999929
+east_cay,3290,EASFL1,2.0,92,2,-0.07041666666666835
+east_cay,3350,EASFL1,2.0,92,2,-0.27937499999999993
+east_cay,3364,EASDSL1,21.0,92,2,-0.1601539855072467
+east_cay,3384,EASSL1,10.0,92,2,0.43562499999999993
+east_cay,3947,EASFL1,2.0,91,2,0.0019791666666684193
+east_cay,3950,EASSL1,10.0,91,2,-0.06708333333333272
+east_cay,3952,EASDSL1,21.0,91,2,0.06739583333333599
+east_cay,3986,EASDSL1,21.0,73,2,0.055416666666666003
+east_cay,4024,EASSL1,10.0,73,2,0.006906250000000114
+east_cay,4029,EASFL1,2.0,73,2,-0.062062499999996135
+east_cay,4073,EASFL1,2.0,87,2,0.35395833333333826
+east_cay,4080,EASSL1,10.0,87,2,0.2520937499999967
+east_cay,4096,EASDSL1,21.0,87,2,-0.6214619565217419
+east_cay,4612,EASSL1,10.0,47,2,0.004817632850240727
+east_cay,4687,EASFL1,1.7,47,2,0.18420138888888715
+east_cay,4985,EASFL1,2.0,92,2,0.021436562499998146
+east_cay,5145,EASDSL1,21.0,92,2,0.016687343749998362
+east_cay,5239,EASSL1,10.0,92,2,0.016142951388891547
+east_cay,5481,EASSL1,10.0,92,2,-0.01516556159420368
+east_cay,5797,EASFL1,2.0,92,2,0.04368878472222093
+east_cay,5842,EASDSL1,21.2,92,2,-0.038225989583331454
+east_cay,5941,EASDSL1,20.7,47,2,-0.186840277777776
+east_cay,5952,EASDSL1,21.0,92,2,-0.009326801026569242
+east_cay,6362,EASSL1,10.0,92,2,-0.05968536231883981
+east_cay,6525,EASFL1,2.0,92,2,-0.03731423611110962
+east_cay,6528,EASDSL1,21.0,92,2,0.01787936971618187
+east_cay,6644,EASFL1,2.0,92,2,0.03718878472222542
+east_cay,6667,EASSL1,9.0,92,2,0.0036252185578646845
+east_cay,6742,EASFL1,2.0,182,5,-0.024865833333333143
+east_cay,6743,EASSL1,9.0,177,5,-0.0024902777777811025
+east_cay,6744,EASDSL1,21.2,182,5,0.0012274305555539655
+east_cay,6763,EASDSL1,21.2,182,5,5.7291666667680374e-05
+east_cay,6765,EASSL1,9.0,177,5,0.0032949999999978274
+east_cay,6814,EASFL1,2.0,182,5,-0.019405744047620743
+east_cay,7134,EASSL1,9.0,92,3,0.013972222222223607
+east_cay,7136,EASFL1,2.0,92,3,0.015521944444444102
+east_cay,7162,EASSL1,9.0,92,3,-0.03356833333333675
+east_cay,7545,EASSL1,9.0,92,2,-0.032138160398631044
+east_cay,7570,EASDSL1,21.2,184,2,0.01601316761363414
+east_cay,7782,EASSL1,9.0,92,2,0.011190104166665549
+east_cay,7898,EASSL1,9.0,92,2,0.006735174023125623
+east_cay,7899,EASFL2,2.0,92,2,-0.0036200040920881804
+east_cay,7900,EASDSL1,21.2,92,2,0.0004416181300221922
+east_cay,8139,EASSL1,9.0,92,2,0.008438483270200692
+east_cay,8140,EASFL2,2.0,92,2,-0.019343538510103286
+east_cay,8144,EASDSL1,21.2,92,2,0.010905055239900818
+kelso_reef,Kelso Reef KELDSL1 Water Temperature @18.5m from 2012-12-06 to 2014-05-11 Sensus (5476).csv,KELDSL1,18.5,91,2,-0.5617942874396142
+kelso_reef,Kelso Reef KELDSL1 Water Temperature @18.5m from 2014-05-12 to 2015-06-05 Sensus (4987).csv,KELDSL1,18.5,92,2,-0.046273437500000014
+kelso_reef,Kelso Reef KELDSL1 Water Temperature @19.0m from 1996-07-23 to 1997-08-24 Odyssey (3552).csv,KELDSL1,19.0,37,2,0.0004393115941994097
+kelso_reef,Kelso Reef KELDSL1 Water Temperature @19.0m from 1997-08-25 to 1998-11-19 Odyssey (3289).csv,KELDSL1,19.0,96,2,0.23614583333333528
+kelso_reef,Kelso Reef KELDSL1 Water Temperature @19.0m from 1998-11-20 to 1999-08-09 Odyssey (3368).csv,KELDSL1,19.0,63,2,0.00510416666666913
+kelso_reef,Kelso Reef KELDSL1 Water Temperature @19.0m from 1999-08-10 to 2000-09-07 Odyssey (3969).csv,KELDSL1,19.0,106,2,-0.0620312500000022
+kelso_reef,Kelso Reef KELDSL1 Water Temperature @19.0m from 2000-09-08 to 2001-08-07 Odyssey (4044).csv,KELDSL1,19.0,66,2,-0.0034791666666649235
+kelso_reef,Kelso Reef KELDSL1 Water Temperature @19.0m from 2002-06-12 to 2003-10-18 Odyssey (4156).csv,KELDSL1,19.0,165,2,0.009343749999999318
+kelso_reef,Kelso Reef KELDSL1 Water Temperature @19.0m from 2003-10-19 to 2005-01-04 Odyssey (3663).csv,KELDSL1,19.0,55,2,-0.018499999999999517
+kelso_reef,Kelso Reef KELDSL1 Water Temperature @19.0m from 2005-01-05 to 2006-07-12 Odyssey (3764).csv,KELDSL1,19.0,132,2,0.003321875000001029
+kelso_reef,Kelso Reef KELDSL1 Water Temperature @19.0m from 2006-07-13 to 2007-08-09 Odyssey (3847).csv,KELDSL1,19.0,114,2,-0.12865833333333576
+kelso_reef,Kelso Reef KELFL1 Water Temperature @2.0m from 1996-06-10 to 1997-03-03 Odyssey (3569).csv,KELFL1,2.0,37,2,0.18624999999999758
+kelso_reef,Kelso Reef KELFL1 Water Temperature @2.0m from 1998-04-18 to 1998-11-19 Odyssey (3293).csv,KELFL1,2.0,92,2,0.3151290760869543
+kelso_reef,Kelso Reef KELFL1 Water Temperature @2.0m from 1998-11-20 to 1999-07-26 Odyssey (3351).csv,KELFL1,2.0,54,2,-0.08677083333333435
+kelso_reef,Kelso Reef KELFL1 Water Temperature @2.0m from 1999-07-27 to 2000-08-21 Odyssey (3934).csv,KELFL1,2.0,108,2,-0.0006250000000029843
+kelso_reef,Kelso Reef KELFL1 Water Temperature @2.0m from 2000-08-22 to 2001-08-07 Odyssey (4038).csv,KELFL1,2.0,73,2,0.040322916666671205
+kelso_reef,Kelso Reef KELFL1 Water Temperature @2.0m from 2002-06-12 to 2003-07-15 Odyssey (4185).csv,KELFL1,2.0,121,2,-0.01779166666666754
+kelso_reef,Kelso Reef KELFL1 Water Temperature @2.0m from 2003-07-16 to 2004-07-27 Odyssey (3628).csv,KELFL1,2.0,99,2,0.010286684782606415
+kelso_reef,Kelso Reef KELFL1 Water Temperature @2.0m from 2005-01-05 to 2006-07-12 Odyssey (3762).csv,KELFL1,2.0,132,2,0.040266145833330214
+kelso_reef,Kelso Reef KELFL1 Water Temperature @2.0m from 2006-07-13 to 2007-08-09 Odyssey (3851).csv,KELFL1,2.0,114,2,0.3217600996376788
+kelso_reef,Kelso Reef KELFL1 Water Temperature @2.1m from 2012-12-06 to 2014-05-11 Sensus (5651).csv,KELFL1,2.1,91,2,0.2470606249999996
+kelso_reef,Kelso Reef KELFL1 Water Temperature @2.1m from 2014-05-12 to 2015-05-10 Sensus (5934).csv,KELFL1,2.1,92,2,0.38811333333333486
+kelso_reef,Kelso Reef KELFL2 Water Temperature from 1995-07-04 to 1996-06-09 Odyssey (3514).csv,KELFL2,2.0,63,2,0.045729166666664156
+kelso_reef,Kelso Reef KELSL1 Water Temperature @6.5m from 2012-12-06 to 2014-05-11 Sensus (5855).csv,KELSL1,6.5,91,2,0.3149379740338176
+kelso_reef,Kelso Reef KELSL1 Water Temperature @6.6m from 2014-05-12 to 2015-06-05 Sensus (6505).csv,KELSL1,6.6,92,2,-0.32132085069444294
+kelso_reef,Kelso Reef KELSL1 Water Temperature @7.0m from 1995-07-04 to 1996-06-09 Odyssey (3541).csv,KELSL1,7.0,63,2,-0.15906249999999744
+kelso_reef,Kelso Reef KELSL1 Water Temperature @7.0m from 1996-06-10 to 1997-02-16 Odyssey (3572).csv,KELSL1,7.0,37,2,-0.17552083333333712
+kelso_reef,Kelso Reef KELSL1 Water Temperature @7.0m from 1998-04-18 to 1998-11-19 Odyssey (3287).csv,KELSL1,7.0,92,2,-0.5546875
+kelso_reef,Kelso Reef KELSL1 Water Temperature @7.0m from 1998-11-20 to 1999-07-26 Odyssey (3320).csv,KELSL1,7.0,54,2,0.07088541666666615
+kelso_reef,Kelso Reef KELSL1 Water Temperature @7.0m from 1999-07-27 to 2000-08-21 Odyssey (3945).csv,KELSL1,7.0,108,2,0.04322916666666465
+kelso_reef,Kelso Reef KELSL1 Water Temperature @7.0m from 2000-08-22 to 2001-08-07 Odyssey (3995).csv,KELSL1,7.0,73,2,-0.024020833333334934
+kelso_reef,Kelso Reef KELSL1 Water Temperature @7.0m from 2002-06-12 to 2003-07-15 Odyssey (4181).csv,KELSL1,7.0,121,2,-0.009854166666663389
+kelso_reef,Kelso Reef KELSL1 Water Temperature @7.0m from 2003-07-16 to 2005-01-04 Odyssey (3651).csv,KELSL1,7.0,99,2,0.017729166666669016
+kelso_reef,Kelso Reef KELSL1 Water Temperature @7.0m from 2005-01-05 to 2006-07-12 Odyssey (3718).csv,KELSL1,7.0,132,2,-0.05205124547101647
+kelso_reef,Kelso Reef KELSL1 Water Temperature @7.0m from 2006-07-13 to 2007-08-09 Odyssey (3836).csv,KELSL1,7.0,114,2,-0.16494393115942074
+kelso_reef,Kelso Reef KELSL2 Water Temperature @6.0m from 1995-07-04 to 1996-06-09 Odyssey (4386).csv,KELSL2,6.0,63,2,0.10208333333333286
+lagoon_reef,5939,LAGFL1,1.8,92,2,0.02045416666666533
+lagoon_reef,6569,LAGSL1,8.5,92,2,-0.03563814236111007
+lagoon_reef,6580,LAGFL1,1.8,92,2,0.02106486111111039
+lagoon_reef,6846,LAGSL1,8.5,92,2,-0.015516284722224327
+lagoon_reef,6923,LAGDSL1,25.4,276,2,0.012540104166665955
+lagoon_reef,6925,LAGSL1,8.5,92,2,0.04008447916666924
+lagoon_reef,6929,LAGFL1,1.8,92,2,-0.07232430555555247
+lagoon_reef,7369,LAGSL1,8.5,92,2,0.2955140972222221
+lagoon_reef,7373,LAGFL1,1.8,92,2,-0.2553997569444455
+lagoon_reef,7374,LAGDSL1,25.4,92,2,-0.03605312499999869
+lagoon_reef,7656,LAGFL1,1.8,60,2,0.018582230339104555
+lagoon_reef,7910,LAGDSL1,25.4,60,2,-0.011134887340668698
+lagoon_reef,7940,LAGSL1,8.5,60,2,-0.004215324449853952
+myrmidon_reef,Myrmidon Reef MYRDSL1 Water Temperature @19.0m from 2011-01-03 to 2012-12-04 Sensus (4744).csv,MYRDSL1,19.0,182,2,-0.04004687500000159
+myrmidon_reef,Myrmidon Reef MYRDSL1 Water Temperature @20.0m from 1995-04-13 to 1996-04-23 Odyssey (3506).csv,MYRDSL1,20.0,92,6,0.0908854166666675
+myrmidon_reef,Myrmidon Reef MYRDSL1 Water Temperature @20.0m from 1998-05-01 to 1999-04-26 Odyssey (3355).csv,MYRDSL1,20.0,92,2,0.06680803571428129
+myrmidon_reef,Myrmidon Reef MYRDSL1 Water Temperature @20.0m from 2000-05-14 to 2001-04-30 Odyssey (3991).csv,MYRDSL1,20.0,91,2,0.05297916666667035
+myrmidon_reef,Myrmidon Reef MYRDSL1 Water Temperature @20.0m from 2001-05-01 to 2002-02-09 Odyssey (4036).csv,MYRDSL1,20.0,92,2,0.07096354166666607
+myrmidon_reef,Myrmidon Reef MYRDSL1 Water Temperature @20.0m from 2002-02-10 to 2003-03-11 Odyssey (4119).csv,MYRDSL1,20.0,91,2,0.1540208333333375
+myrmidon_reef,Myrmidon Reef MYRDSL1 Water Temperature @20.0m from 2003-03-12 to 2004-04-23 Odyssey (4201).csv,MYRDSL1,20.0,90,2,0.11670833333333341
+myrmidon_reef,Myrmidon Reef MYRDSL1 Water Temperature @20.0m from 2004-04-24 to 2005-05-02 Odyssey (3777).csv,MYRDSL1,20.0,92,2,-0.12225989583333075
+myrmidon_reef,Myrmidon Reef MYRDSL1 Water Temperature @20.0m from 2005-05-03 to 2006-07-10 Odyssey (3755).csv,MYRDSL1,20.0,128,2,0.13469791666667064
+myrmidon_reef,Myrmidon Reef MYRDSL1 Water Temperature @20.0m from 2011-05-01 to 2012-12-04 Sensus (4863).csv,MYRDSL1,20.0,182,2,0.0410386805555536
+myrmidon_reef,Myrmidon Reef MYRDSL1 Water Temperature @20.0m from 2020-05-27 to 2021-03-26 Vemco (6969).csv,MYRDSL1,20.0,92,4,0.06877530618687189
+myrmidon_reef,Myrmidon Reef MYRDSL1 Water Temperature @20.0m from 2021-03-27 to 2022-03-01 Vemco (7214).csv,MYRDSL1,20.0,92,2,-0.019875562394782165
+myrmidon_reef,Myrmidon Reef MYRDSL1 Water Temperature @20.0m from 2022-03-02 to 2024-08-17 Vemco (7981).csv,MYRDSL1,20.0,159,2,-0.04361027882996282
+myrmidon_reef,Myrmidon Reef MYRDSL1 Water Temperature @20.0m from 2024-03-07 to 2024-09-13 Vemco (7954).csv,MYRDSL1,20.0,78,3,0.11087165404040533
+myrmidon_reef,Myrmidon Reef MYRFL1 Water Temperature @2.0m from 2020-05-27 to 2021-03-27 RBRsolo3 (6975).csv,MYRFL1,2.0,92,4,-0.08494069023568862
+myrmidon_reef,Myrmidon Reef MYRFL1 Water Temperature @2.0m from 2020-05-27 to 2021-03-27 Vemco (6960).csv,MYRFL1,2.0,92,4,-0.10744091032608338
+myrmidon_reef,Myrmidon Reef MYRFL1 Water Temperature @2.0m from 2024-06-05 to 2025-04-04 RBRsolo3 (7936).csv,MYRFL1,2.0,76,3,-0.09840828598485274
+myrmidon_reef,Myrmidon Reef MYRFL1 Water Temperature @3.8m from 2011-05-01 to 2012-08-15 Sensus (5637).csv,MYRFL1,3.8,155,2,-0.10300086111111284
+myrmidon_reef,Myrmidon Reef MYRFL1 Water Temperature @4.0m from 1995-04-13 to 1996-04-23 Odyssey (3522).csv,MYRFL1,4.0,92,6,-0.18359375000000355
+myrmidon_reef,Myrmidon Reef MYRFL1 Water Temperature @4.0m from 1998-05-02 to 1999-04-26 Odyssey (3340).csv,MYRFL1,4.0,92,2,-0.0866145833333345
+myrmidon_reef,Myrmidon Reef MYRFL1 Water Temperature @4.0m from 2000-05-14 to 2001-04-30 Odyssey (4031).csv,MYRFL1,4.0,91,2,-0.14121557971014553
+myrmidon_reef,Myrmidon Reef MYRFL1 Water Temperature @4.0m from 2001-05-01 to 2002-02-09 Odyssey (4093).csv,MYRFL1,4.0,92,2,-0.1227395833333329
+myrmidon_reef,Myrmidon Reef MYRFL1 Water Temperature @4.0m from 2002-02-10 to 2003-03-11 Odyssey (4118).csv,MYRFL1,4.0,91,2,-0.28066666666666507
+myrmidon_reef,Myrmidon Reef MYRFL1 Water Temperature @4.0m from 2003-03-12 to 2004-04-23 Odyssey (4176).csv,MYRFL1,4.0,90,2,-0.19032291666666978
+myrmidon_reef,Myrmidon Reef MYRFL1 Water Temperature @4.0m from 2004-04-24 to 2005-05-02 Odyssey (3767).csv,MYRFL1,4.0,92,2,0.04943153409091039
+myrmidon_reef,Myrmidon Reef MYRFL1 Water Temperature @4.0m from 2005-05-09 to 2006-07-09 Odyssey (3733).csv,MYRFL1,4.0,128,2,-0.14910342261904574
+myrmidon_reef,Myrmidon Reef MYRFL1 Water Temperature from 2019-05-29 to 2020-05-26 SeaBird (5631).csv,MYRFL1,3.9,92,3,0.020254916877103568
+myrmidon_reef,Myrmidon Reef MYRFL1 Water Temperature from 2019-05-29 to 2020-05-26 Vemco (6651).csv,MYRFL1,3.9,91,3,-0.028882222222222254
+myrmidon_reef,Myrmidon Reef MYRSL1 Water Temperature @8.0m from 1995-04-13 to 1996-04-23 Odyssey (4431).csv,MYRSL1,8.0,92,6,-0.05182291666666927
+myrmidon_reef,Myrmidon Reef MYRSL1 Water Temperature @8.0m from 1998-05-01 to 1999-04-26 Odyssey (3343).csv,MYRSL1,8.0,92,2,0.027239583333333428
+myrmidon_reef,Myrmidon Reef MYRSL1 Water Temperature @8.0m from 2000-05-14 to 2001-04-30 Odyssey (4008).csv,MYRSL1,8.0,91,2,0.08099999999999952
+myrmidon_reef,Myrmidon Reef MYRSL1 Water Temperature @8.0m from 2001-05-01 to 2002-02-09 Odyssey (4075).csv,MYRSL1,8.0,92,2,0.06626562500000155
+myrmidon_reef,Myrmidon Reef MYRSL1 Water Temperature @8.0m from 2002-02-10 to 2003-03-11 Odyssey (4151).csv,MYRSL1,8.0,91,2,0.12592708333333746
+myrmidon_reef,Myrmidon Reef MYRSL1 Water Temperature @8.0m from 2003-03-12 to 2004-04-23 Odyssey (4229).csv,MYRSL1,8.0,90,2,0.06870833333333337
+myrmidon_reef,Myrmidon Reef MYRSL1 Water Temperature @8.0m from 2004-04-24 to 2005-05-02 Odyssey (3812).csv,MYRSL1,8.0,92,2,0.08757722537878898
+myrmidon_reef,Myrmidon Reef MYRSL1 Water Temperature @8.0m from 2005-05-03 to 2006-07-10 Odyssey (3728).csv,MYRSL1,8.0,128,2,0.02169791666666754
+myrmidon_reef,Myrmidon Reef MYRSL1 Water Temperature @8.0m from 2019-05-29 to 2020-05-26 SeaBird (6382).csv,MYRSL1,8.0,92,3,0.09842383207070782
+myrmidon_reef,Myrmidon Reef MYRSL1 Water Temperature @8.0m from 2019-05-29 to 2020-05-26 Vemco (5924).csv,MYRSL1,8.0,92,3,-0.030971736111110815
+myrmidon_reef,Myrmidon Reef MYRSL1 Water Temperature @8.0m from 2020-05-27 to 2021-03-26 RBRsolo3 (6976).csv,MYRSL1,8.0,92,4,0.06537005997474843
+myrmidon_reef,Myrmidon Reef MYRSL1 Water Temperature @8.0m from 2020-05-27 to 2021-03-26 Vemco (6963).csv,MYRSL1,8.0,92,4,0.029183293876263505
+myrmidon_reef,Myrmidon Reef MYRSL1 Water Temperature @8.0m from 2021-03-27 to 2022-03-01 SeaBird (7226).csv,MYRSL1,8.0,92,2,0.012809479166669746
+myrmidon_reef,Myrmidon Reef MYRSL1 Water Temperature @8.0m from 2021-03-27 to 2022-03-01 Vemco (7213).csv,MYRSL1,8.0,92,2,0.004880902777781415
+myrmidon_reef,Myrmidon Reef MYRSL1 Water Temperature @8.0m from 2022-03-02 to 2023-03-14 RBRsolo3 (7514).csv,MYRSL1,8.0,92,2,0.012596180555554781
+myrmidon_reef,Myrmidon Reef MYRSL1 Water Temperature @8.0m from 2022-03-02 to 2023-03-14 Vemco (7459).csv,MYRSL1,8.0,92,2,0.001214722222224296
+myrmidon_reef,Myrmidon Reef MYRSL1 Water Temperature @8.0m from 2024-06-05 to 2024-08-17 RBRsolo3 (7958).csv,MYRSL1,8.0,65,3,0.12552617424242385
+myrmidon_reef,Myrmidon Reef MYRSL2A Water Temperature @7.0m from 1995-04-13 to 1996-04-23 Odyssey (4413).csv,MYRSL2A,7.0,92,6,-0.07828124999999808
+myrmidon_reef,Myrmidon Reef MYRSL2B Water Temperature @7.0m from 1995-04-13 to 1996-04-23 Odyssey (4452).csv,MYRSL2B,7.0,92,6,0.13307291666666643
+myrmidon_reef,Myrmidon Reef MYRSL3A Water Temperature @10.0m from 1995-04-13 to 1996-04-23 Odyssey (4467).csv,MYRSL3A,10.0,92,6,-0.0447395833333335
+myrmidon_reef,Myrmidon Reef MYRSL3B Water Temperature @7.0m from 1995-04-13 to 1996-04-23 Odyssey (4401).csv,MYRSL3B,7.0,92,6,0.079218749999999
+myrmidon_reef,Myrmidon Sensor Float 1 Water Temperature @5m from 2011-05-03 to 2015-09-08.csv,Myrmidon Sensor Float 1,5.0,94,3,0.12990821557971088
+rib_reef,Rib Reef RIBCH1 Water Temperature @1.9m from 2014-02-27 to 2014-10-02 Sensus (5507).csv,RIBCH1,1.9,92,4,0.12189145833333193
+rib_reef,Rib Reef RIBCH1 Water Temperature @2.0m from 2015-04-15 to 2015-11-23 Sensus (5046).csv,RIBCH1,2.0,92,7,-0.49094320917508405
+rib_reef,Rib Reef RIBCH2 Water Temperature @3.3m from 2014-02-27 to 2014-10-02 Sensus (5070).csv,RIBCH2,3.3,92,4,0.0387343516002403
+rib_reef,Rib Reef RIBCHS2M Water Temperature from 2016-04-01 to 2017-03-30 Vemco (6176).csv,RIBCHS2M,2.0,92,3,0.011741666666665651
+rib_reef,Rib Reef RIBCHS9M Water Temperature from 2016-04-01 to 2017-03-30 Vemco (6066).csv,RIBCHS9M,9.0,92,3,-0.025190558574879063
+rib_reef,Rib Reef RIBFL1 Water Temperature @1.9m from 2013-06-03 to 2014-03-22 Sensus (4903).csv,RIBFL1,1.9,86,6,-0.3889487598128021
+rib_reef,Rib Reef RIBFL1 Water Temperature @1.9m from 2014-03-23 to 2015-03-14 Sensus (6211).csv,RIBFL1,1.9,91,4,0.16489781250000135
+rib_reef,Rib Reef RIBFL1 Water Temperature @2.0m from 2015-03-16 to 2016-02-06 Vemco (5993).csv,RIBFL1,2.0,89,7,0.09126888888889084
+rib_reef,Rib Reef RIBFL1 Water Temperature from 2016-02-02 to 2016-07-19 Vemco (5414).csv,RIBFL1,2.0,46,3,-0.017478185386472944
+rib_reef,Rib Reef RIBFL1 Water Temperature from 2016-07-22 to 2017-03-30 Vemco (6356).csv,RIBFL1,2.0,38,3,0.004290205314008588
+rib_reef,Rib Reef RIBSL1 Water Temperature @10.0m from 2015-03-16 to 2016-02-06 Vemco (5871).csv,RIBSL1,10.0,92,7,0.06362197916666723
+rib_reef,Rib Reef RIBSL1 Water Temperature @9.4m from 2013-06-03 to 2014-03-22 Sensus (5687).csv,RIBSL1,9.4,87,6,-0.263537907196973
+rib_reef,Rib Reef RIBSL1 Water Temperature @9.6m from 2014-03-23 to 2015-03-14 Sensus (5247).csv,RIBSL1,9.6,92,4,-0.23087052083333148
+rib_reef,Rib Reef RIBSL1 Water Temperature from 2016-02-08 to 2017-03-30 Vemco (6098).csv,RIBSL1,9.0,92,3,0.01854375000000097
+rib_reef,Rib Reef Sensor Float 1 Water Temperature @10m from 2011-12-14 to 2016-04-20.csv,Sensor Float 1,10.0,167,6,0.05464930555555725
+rib_reef,Rib Reef Sensor Float 1 Water Temperature @16.8m from 2011-12-14 to 2017-07-19.csv,Sensor Float 1,16.8,144,6,0.012526909722222257
+rib_reef,Rib Reef Sensor Float 1 Water Temperature @20m from 2011-12-14 to 2016-03-15.csv,Sensor Float 1,19.7,153,6,-0.008348121843436473
+rib_reef,Rib Reef Sensor Float 1 Water Temperature @22.6m from 2011-12-14 to 2016-06-24.csv,Sensor Float 1,22.8,242,6,-0.04906528230676166
+rib_reef,Rib Reef Sensor Float 1 Water Temperature @3.1m from 2011-12-14 to 2017-02-14.csv,Sensor Float 1,3.1,145,6,0.0870943497474741
+sand_bank_no7,7104,SANSL1,8.7,74,2,-0.26663819444444314
+sand_bank_no7,7391,SANDSL1,18.0,74,2,0.07629857638888815
+sand_bank_no7,8249,SANFL1,3.0,74,2,0.18531687499999983
+turner_cay,3380,TURSL1,9.0,90,2,-0.11276041666666714
+turner_cay,3401,TURDSL1,20.0,90,2,-0.12958333333333272
+turner_cay,3403,TURFL1,2.0,90,2,0.23052083333333506
+turner_cay,3937,TURSL1,9.0,84,2,0.05073390151515156
+turner_cay,3970,TURFL1,2.0,84,2,-0.04817708333333215
+turner_cay,3990,TURDSL1,20.0,84,2,-0.006487771739132953
+turner_cay,4006,TURFL1,2.0,73,2,0.05799999999999983
+turner_cay,4014,TURSL1,9.0,73,2,0.01659375000000196
+turner_cay,4054,TURDSL1,20.0,73,2,-0.07685416666666711
+turner_cay,4076,TURDSL1,20.0,103,2,0.015635416666665236
+turner_cay,4106,TURSL1,9.0,103,2,-0.05463162878788097
+turner_cay,4131,TURFL1,2.0,103,2,0.040895833333330245
+turner_cay,4162,TURFL1,2.0,89,2,0.17528125000000117
+turner_cay,4168,TURDSL1,20.0,89,2,0.019760416666663616
+turner_cay,4191,TURSL1,9.0,89,2,-0.19837499999999864
+tydeman_cay,5512,TYDFL1,3.4,92,3,0.02996694234006725
+tydeman_cay,5979,TYDSL1,7.1,92,3,-0.007797508943603759
+tydeman_cay,6077,TYDFL1,3.4,92,3,0.007797508943603759
+tydeman_cay,6633,TYDSL1,7.1,92,3,-0.015200573968856546
+tydeman_cay,6927,TYDFL1,3.4,92,3,0.002599281355220029
+tydeman_cay,6928,TYDSL1,7.1,92,3,-0.005427728174602464
+tydeman_cay,6932,TYDSL1,7.1,92,3,-0.007544899891776424
+tydeman_cay,6937,TYDFL1,3.4,92,3,0.015539444444442552
+tydeman_cay,7098,TYDFL1,3.4,92,3,0.028676701388889114
+tydeman_cay,7100,TYDSL1,7.1,92,3,-0.02862777251683646
+tydeman_cay,7106,TYDFL1,3.4,92,3,0.015428526936027254
+tydeman_cay,7351,TYDSL1,7.1,92,3,-0.014717992950338044
+tydeman_cay,7368,TYDSL1,7.1,92,2,-0.017538874684342787
+tydeman_cay,7371,TYDFL1,3.4,92,2,0.032746888941499463
+tydeman_cay,7433,TYDFL1,3.4,92,2,-0.01667192685786567

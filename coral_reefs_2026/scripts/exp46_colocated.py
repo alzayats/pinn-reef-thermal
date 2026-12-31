@@ -1,0 +1,15 @@
+"""Bleaching and temperature at the same sites and depths: Davies Reef 2022 (EcoRRAP loggers at the plots scored by Alvarez-Noriega et al. 2025); EcoRRAP heat/ordinary widening; Myrmidon 2002 (Muir et al. 2021)."""
+import numpy as np, pandas as pd
+E = pd.read_pickle("outputs/exp46/ecorrap_daily.pkl"); D = pd.read_pickle("outputs/exp39/daily.pkl"); b = pd.read_csv("data/depth_evidence/aims2022/bleaching_data.csv"); b["any"] = b.Bleaching > 1; b["sev"] = b.Bleaching > 2
+S = D[D.reef == "davies_reef"].drop_duplicates("day").set_index("day").sort_index(); M = S.MMM.iloc[0]; x = E[~E.inst.str.contains("FR1D-RBR")]; P = x[x.site.str.startswith("OCDA")].pivot_table(index="day", columns="site", values="T"); w = P["2022-01-24":"2022-03-28"]; print("Davies MMM", M, "satellite mean 24 Jan-28 Mar %.2f" % S.CRW_SST["2022-01-24":"2022-03-28"].mean())
+aims = D[(D.reef == "davies_reef")].pivot_table(index="day", columns="depth", values="T").loc["2022-01-24":"2022-03-28"]
+def line(n, v): v = v.dropna(); h = v - M; print(f"  {n:10s} days {len(v)} mean {v.mean():.2f} max {v.max():.2f} days>=MMM+1 {(h >= 1).sum()} heat accumulated {h[h >= 1].sum() / 7:.1f} C-weeks")
+for c in w: line(c, w[c])
+for c in aims: line(f"AIMS {c}m", aims[c])
+for s in ("OCDA_FR1", "OCDA_BA1"):
+    d = (w[s + "S"] - w[s + "D"]).dropna(); hs = (S.CRW_SST - S.MMM).reindex(d.index); print(s, "shallow-deep mean %.2f; satellite heat days %.2f (n %d), others %.2f" % (d.mean(), d[hs >= 1].mean(), (hs >= 1).sum(), d[hs < 1].mean())); q = b[b.Site.isin([s + "S", s + "D"])]; print(q.groupby("Zone")[["any", "sev"]].agg(["mean", "size"]).round(2).to_string())
+    k = q.groupby(["Taxa", "Zone"])["any"].agg(["mean", "size"]).unstack().dropna(); ws = k["size"].S * k["size"].D / k["size"].sum(axis=1); print("   same taxa deep minus shallow %+.2f" % (((k["mean"].D - k["mean"].S) * ws).sum() / ws.sum()), "taxa", len(k))
+print("\nEcoRRAP widening, nearest SST from study reefs, Dec-Apr, >=5 days each"); near = {"OCDA": "davies_reef", "PAPE": "pandora_reef", "CBHE": "one_tree_island"}
+for a, c in (("OCDA_FR1S", "OCDA_FR1D"), ("OCDA_FR1S", "OCDA_FR1B"), ("OCDA_BA1S", "OCDA_BA1D"), ("PAPE_BA1S", "PAPE_BA1D"), ("CBHE_FR2S", "CBHE_FR2D")):
+    Q = x.pivot_table(index="day", columns="site", values="T"); s = D[D.reef == near[a[:4]]].drop_duplicates("day").set_index("day"); d = pd.DataFrame(dict(c=Q[a] - Q[c], hs=s.CRW_SST - s.MMM)).dropna(); d = d[d.index.month.isin([12, 1, 2, 3, 4])]; d["s"] = d.index.year + (d.index.month >= 7); print(a, c, " ".join(f"{k}: ordinary {g.c[g.hs <= 0].mean():.2f} ({(g.hs <= 0).sum()}) heat {g.c[g.hs >= 1].mean():.2f} ({(g.hs >= 1).sum()});" for k, g in d.groupby("s")))
+m = pd.read_csv("data/depth_evidence/muir2021/Bleaching.data.GBR_Dryad.csv"); print(m.reef.value_counts().to_dict(), m.bleach.unique(), m.bleach2.unique(), m["in.situ"].value_counts().to_dict()); q = m[m.reef.str.contains("yrmid")]; print(q.groupby(["habitat", "depth"]).agg(n=("bleach", "size"), any=("bleach", lambda v: (v > 0).mean()), mean=("bleach", "mean"), top=("bleach", lambda v: (v == m.bleach.max()).mean())).round(2).to_string())

@@ -1,0 +1,64 @@
+"""Model with one shallow logger, wind and duration of relief, and tables by reef and by summer. usage: exp50_model_wind_tables.py model|water|table|more|tabs"""
+import sys, os, glob, numpy as np, pandas as pd; from scipy import stats
+sys.path.insert(0, "scripts"); from exp47_revision_numbers import pairs, ext, rep, tr, boot, dhw, MASS, I
+D = pd.read_pickle(I + "daily.pkl"); H = D[D.hot]; P = pairs(H); P["c"] = P.sh - P.dp; W = sys.argv[1]
+if W == "model":   # stored predictions only
+    O = "outputs/exp37/FINAL_"; F = pd.read_pickle(O + "rows.pkl").reset_index(drop=True); L = lambda p: np.load(O + p + ".npy").astype(float); F["PINN"] = F.lin + (L("pinn_old") + L("pinn_all")) / 2; F["trees"] = F.lin + L("trees"); F["ridge"] = F.lin + L("ridge"); F = F.rename(columns=dict(sst="satellite", lin="line")); M = ["satellite", "line", "ridge", "trees", "PINN"]
+    F["day"] = pd.to_datetime(F.t + 36000, unit="s").dt.floor("D"); F["summer"] = F.day.dt.year + (F.day.dt.month >= 7)
+    bad = ((F.reef == "east_cay") & F.z.between(20.4, 21.6) & F.day.between("2001-08-18", "2002-08-12")) | ((F.reef == "geoffrey_bay") & F.z.between(5.4, 6.6) & F.day.between("2005-10-01", "2005-12-31"))
+    e = lambda x: {m: round(np.sqrt(((x[m] - x.y)**2).groupby(x.reef).mean()).mean(), 3) for m in M}; print("hidden rows from rejected records", bad.sum(), "of", len(F)); print("all", e(F)); print("without them", e(F[~bad]))
+    X = F[F.day.dt.month.isin([12, 1, 2, 3, 4]) & (F.z >= 15) & (F.lev == "1") & F.hu & ~F.hl & ~bad]   # one logger, above the hidden deep one
+    for nm, zmax in (("given logger at <=6 m", 6), ("given logger at <=10 m", 10)):
+        x = X[X.za <= zmax]; d = x.groupby(["reef", "z", "summer", "day"])[["y", "Ta", "anom"] + M].mean().reset_index(); d["h"] = np.select([d.anom >= 1, d.anom <= 0], ["heat", "none"], ""); R = {}
+        for m in ["y"] + M: q = d.assign(c=d.Ta - d[m])[d.h != ""].groupby(["reef", "z", "summer", "h"]).c.agg(["mean", "size"]).unstack(); q = q[(q["size"]["heat"] >= 5) & (q["size"]["none"] >= 5)]["mean"]; R[m] = q.heat - q.none; R[m + "_heat"] = q.heat
+        R = pd.DataFrame(R); R.to_csv(f"outputs/exp46/one_logger_{zmax}m.csv"); print("\n" + nm, "reef-summers", len(R)); print("extra widening\n", R[["y"] + M].groupby("reef").mean().round(2).to_string()); print("shallow-deep on heat days\n", R[[a + "_heat" for a in ["y"] + M]].groupby("reef").mean().round(2).to_string()); print("across reef-summers: correlation with measured", {m: round(R[m + "_heat"].corr(R["y_heat"]), 2) for m in M if m != "line"}, "mean abs error", {m: round((R[m + "_heat"] - R["y_heat"]).abs().mean(), 2) for m in M})
+        print("bias of the deep estimate on heat days", {m: round((d[m] - d.y)[d.h == "heat"].groupby(d.reef).mean().mean(), 2) for m in M})
+    for nm, q in (("one logger, shallower than hidden", F.hu & ~F.hl), ("one logger, deeper than hidden", F.hl & ~F.hu)):
+        for a, z in (("shallow hidden <=6", F.z <= 6), ("6-10", F.z.between(6.1, 10)), ("deep hidden", F.z >= 15)): x = F[q & z & (F.lev == "1") & (F.anom >= 1) & ~bad]; print(nm, a, x.reef.nunique(), len(x), e(x) if len(x) else "")
+if W == "water":
+    E = {"davies_reef": "davies", "kelso_reef": "kelso", "myrmidon_reef": "myrmidon", "rib_reef": "rib"}; Q = []
+    for r in P.reef.unique():
+        f = sorted(glob.glob(f"data/new_reefs/era5/{r}_*.csv") or glob.glob(f"outputs/exp29/era5/{E.get(r, r)}_*.csv")); w = pd.concat([pd.read_csv(x) for x in f]).drop_duplicates("time"); w["day"] = (pd.to_datetime(w.time) + pd.Timedelta(hours=10)).dt.floor("D"); w = w.groupby("day")[["wind_speed_10m", "shortwave_radiation"]].mean().asfreq("D").rolling(3, min_periods=3).mean().rename(columns=dict(wind_speed_10m="wind", shortwave_radiation="sun")).reset_index(); Q.append(P[P.reef == r].merge(w, on="day"))
+    Q = pd.concat(Q).dropna(); Q.to_pickle("outputs/exp46/gap_wind.pkl"); print("wind units check", Q.wind.describe().round(1).to_dict()); hot = Q.hs >= 1
+    for v in ("wind", "sun"): rep(v + " (3-day mean), heat minus ordinary", ext(Q, v))
+    Q["mo"] = Q.day.dt.month; k = ["reef", "summer", "mo"]; a = Q.copy(); a[["c", "wind", "sun", "hs"]] = a[["c", "wind", "sun", "hs"]] - a.groupby(k)[["c", "wind", "sun", "hs"]].transform("mean")
+    for v in ("wind", "sun", "hs"): m = a.groupby("reef")[["c", v]].corr().iloc[0::2][v].droplevel(1); print("daily correlation of gap with", v, "within month", tr(m), m.round(2).to_dict())
+    Q["calm"] = Q.wind < Q.groupby("reef").wind.transform("median")
+    for n, g in (("calm", Q[Q.calm]), ("windy", Q[~Q.calm])): print(n, "half: gap", {c: round(x.groupby("reef").c.mean().mean(), 2) for c, x in (("ordinary", g[g.hs <= 0]), ("heat", g[g.hs >= 1]))}, "share of heat days", round((Q[hot].calm if n == "calm" else ~Q[hot].calm).groupby(Q[hot].reef).mean().mean(), 2))
+    # did the deep water cool? heat-stress spells: change of deep temperature over the previous 3 and 7 days
+    for k in (3, 7):
+        s = P[["reef", "day", "dp", "sh"]].assign(day=P.day + pd.Timedelta(days=k)); x = P[P.hs >= 1].merge(s, on=["reef", "day"], suffixes=("", "0")); g = lambda q: round(q.groupby(x.reef).mean().mean(), 2); print(f"heat days: deep cooled over {k} d", g(x.dp < x.dp0), "by >=0.5", g(x.dp - x.dp0 <= -.5), "while shallow warmed", g((x.dp - x.dp0 <= -.5) & (x.sh > x.sh0)), "mean change deep", g(x.dp - x.dp0), "shallow", g(x.sh - x.sh0))
+    q = ext(P, "dp"); q2 = P.assign(o=P.dp).query("hs >= 1"); o = P[P.hs <= 0].groupby(["reef", "summer"]).dp.mean().rename("o0").reset_index(); q2 = q2.merge(o, on=["reef", "summer"]); print("heat days on which deep is cooler than that summer's ordinary-day mean", round((q2.dp < q2.o0).groupby(q2.reef).mean().mean(), 2))
+    q = ext(P); print("\nextra by summer"); print(q.assign(mass=q.summer.isin(MASS)).groupby(["mass", "summer"]).v.agg(["mean", "size", "min", "max"]).round(2).to_string()); g = q.assign(m=q.summer.isin(MASS)); print({m: (round(x.groupby("reef").v.mean().mean(), 2), len(x), (x.v > 0).sum(), x.reef.nunique()) for m, x in g.groupby("m")})
+    j = P[P.day.dt.month.isin([1, 2, 3])].groupby(["reef", "summer"]).c.agg(["mean", "size"]).reset_index(); j = j[(j["size"] >= 45) & j.summer.isin(MASS)]; print(j.groupby("summer")["mean"].agg(["mean", "size", "min", "max"]).round(2).to_string())
+    X = pd.read_csv("outputs/exp46/dhw_shallow_all.csv"); X = X[(X["sat"] >= 1) | (X["log"] >= 1)]; c = pd.read_csv("outputs/exp46/coast.csv"); print(c.columns.tolist()); print(c.head(3).to_string())
+    print("satellite minus logger by era (summers)", X.assign(d=X["sat"] - X["log"]).groupby("era").d.agg(["mean", "size"]).round(2).to_string())
+    x = H[(H.reef == "davies_reef") & (H.summer == 2022)]; print(x.pivot_table(index="depth", values=["T", "n"], aggfunc=["mean", "size"]).round(2).to_string()); p = P[(P.reef == "davies_reef") & (P.summer == 2022)]; print("Davies 2022 gap by month", p.groupby(p.day.dt.month).c.mean().round(2).to_dict(), "days over threshold", (p.sh >= p.MMM + 1).sum(), (p.dp >= p.MMM + 1).sum(), len(p), "first/last", p.day.min().date(), p.day.max().date())
+if W == "table":
+    S = {"Dec-Feb": D.day.dt.month.isin([12, 1, 2]), "Jun-Aug": D.day.dt.month.isin([6, 7, 8]), "heat": D.hot & (D.hs >= 1)}; R = []
+    for n, q in S.items():
+        k = D[q].groupby(["reef", "bin", "summer"])["T"].agg(["mean", "size"]).reset_index(); k = k[k["size"] >= (5 if n == "heat" else 45)]; t = k.groupby(["reef", "bin"])["mean"].agg(["mean", "size"]).unstack(); sst = D[q].drop_duplicates(["reef", "day"]).groupby("reef").CRW_SST.mean(); print("\n" + n); print(t["mean"].assign(sat=sst).round(1).to_string())
+if W == "more":
+    x = H.assign(v=H["T"] - H.CRW_SST, cl=pd.cut(H.hs, [-9, 0, 1, 9], right=True, labels=["<=0", "0-1", ">=1"]).astype(str)); k = x.groupby(["cl", "bin", "reef", "summer"]).v.agg(["mean", "size"]).reset_index(); k = k[k["size"] >= 5]; print(k.groupby(["cl", "bin", "reef"])["mean"].mean().groupby(["cl", "bin"]).agg(["mean", "size"]).round(2).unstack(0).to_string()); u = H.drop_duplicates(["reef", "day"]); print("share of Dec-Apr days", {n: round(q.groupby(u.reef).mean().mean(), 2) for n, q in (("<=0", u.hs <= 0), ("0-1", (u.hs > 0) & (u.hs < 1)), (">=1", u.hs >= 1))})
+    # slope loggers only: 6-10 m against 15 m or deeper, no reef-flat logger involved
+    g = np.select([H.depth.between(6.01, 10.5), H.depth >= 15], ["sh", "dp"], ""); Q = H[g != ""].assign(g=g[g != ""]).pivot_table(index=["reef", "summer", "day", "CRW_SST", "MMM", "hs"], columns="g", values="T").dropna().reset_index(); Q["c"] = Q.sh - Q.dp; q = ext(Q); print(rep("6-10.5 m minus >=15 m, extra", q).round(2).to_dict()); print("ordinary / heat", rep("  gap ordinary", Q[Q.hs <= 0].groupby(["reef", "summer"]).c.mean().rename("v").reset_index()).mean().round(2))
+    z = ext(P); print("same reefs, main", z[z.reef.isin(q.reef)].groupby("reef").v.mean().round(2).to_dict())
+    X = pd.read_csv("outputs/exp46/dhw_shallow_all.csv"); X = X[(X["sat"] >= 1) | (X["log"] >= 1)].merge(pd.read_csv("outputs/exp46/coast.csv")[["reef", "coast_km", "lat"]], on="reef")
+    for n, b in (("<15 km", X.coast_km < 15), ("15-25 km", X.coast_km.between(15, 25)), (">25 km", X.coast_km > 25), (">=15 km", X.coast_km >= 15), (">25 km without far north", (X.coast_km > 25) & (X.lat < -15)), ("far north offshore + Tydeman", (X.lat > -15))): y = X[b]; a = y.groupby("reef")[["sat", "log"]].mean().mean(); print(f"{n:32s} reefs {y.reef.nunique()} sat {a['sat']:.1f} log {a['log']:.1f} logger higher {(y['log'] > y['sat']).sum()}/{len(y)}", sorted(y.reef.unique()))
+    m = X.groupby("reef").agg(d=("coast_km", "first"), lat=("lat", "first"), s=("sat", "mean"), l=("log", "mean")); m["r"] = m.l - m.s; rk = m.rank(); rx = lambda a, b, c: (lambda ra: np.corrcoef(*ra)[0, 1])([rk[a] - np.polyval(np.polyfit(rk[c], rk[a], 1), rk[c]), rk[b] - np.polyval(np.polyfit(rk[c], rk[b], 1), rk[c])]); print("partial rank corr of difference with distance given latitude", round(rx("r", "d", "lat"), 2), "with latitude", round(rk.r.corr(rk.lat), 2)); X["era"] = np.where(X.summer <= 2015, "to 2015", "2016-26"); print(X.groupby(["era", X.coast_km < 15])[["sat", "log"]].agg(["mean", "size"]).round(1).to_string())
+    n = X.assign(d=X["log"] - X["sat"]).groupby(["reef", "era"]).d.mean().unstack().dropna(); print("same reefs, logger minus satellite by era", n.mean().round(2).to_dict(), len(n), tr(n["to 2015"] - n["2016-26"]))
+    d = D[(D.reef == "davies_reef")]; W8 = d[d.day.dt.month.isin([6, 7, 8])].assign(v=lambda y: y["T"] - y.CRW_SST); print(W8[W8.day.dt.year >= 2016].groupby([W8.day.dt.year, "depth"]).v.mean().unstack().round(2).to_string())
+    s = d[(d.summer == 2022) & d.hot]; T = s.pivot_table(index="day", columns="depth", values="T"); print("Davies 2022 DHW by logger", {c: round(dhw(T[c].dropna(), s.MMM.iloc[0], T[c].dropna().index), 1) for c in T}, "sat", round(dhw(s.drop_duplicates("day").CRW_SST, s.MMM.iloc[0], s.drop_duplicates("day").day), 1)); print(T.loc["2022-01-24":"2022-03-28"].mean().round(2).to_dict())
+if W == "tabs":   # ESM tables: actual temperatures by depth at all reefs (satellite mean + mean same-day difference, so depths share the same days), and each mass-bleaching summer
+    O = "outputs/tables/"; T = pd.read_csv("outputs/exp46/coast.csv").set_index("reef").sort_values("lat", ascending=False); NM = {l.split("&")[0].strip(): 0 for l in open(O + "tabX2.tex")}; name = lambda r: next((n for n in NM if n.lower().replace(".", "").split()[0] == r.split("_")[0] and (r != "sand_bank_no7" or "Sand" in n)), r); mo = D.day.dt.month; L = []
+    for r in T.index:
+        c = [name(r)]
+        for q in (mo.isin([6, 7, 8]), D.hot & (D.hs <= 0), D.hot & (D.hs >= 1)):
+            x = D[(D.reef == r) & q]; s0 = x.drop_duplicates("day").CRW_SST.mean(); c.append(f"{s0:.1f}")
+            for b in ("0-3", "3-6", "6-10", "15-26"): y = x[x.bin == b]; c.append(f"{s0 + (y['T'] - y.CRW_SST).mean():.1f}" if y.day.nunique() >= 10 else "--")
+        L.append(" & ".join(c) + r" \\")
+    open(O + "tabX6.tex", "w").write("\n".join(L)); print("\n".join(L))
+    q = ext(P); j = P[mo.reindex(P.index).notna() & P.day.dt.month.isin([1, 2, 3])].groupby(["reef", "summer"]).c.agg(["mean", "size"]).reset_index(); j = j[j["size"] >= 45]; L = []; f = lambda v: f"{v:.2f}".replace("-", "$-$")
+    for y in MASS:
+        a, b = j[j.summer == y]["mean"], q[q.summer == y].v; L.append(f"{y} & {len(a)} & {f(a.mean())} & {f(a.min())} to {f(a.max())} & {len(b)} & {f(b.mean())} & {f(b.min())} to {f(b.max())} \\\\" if len(b) else f"{y} & {len(a)} & {f(a.mean())} & & 0 & & \\\\")
+    a, b = j[~j.summer.isin(MASS)]["mean"], q[~q.summer.isin(MASS)].v; L.append(f"\\midrule All other summers & {len(a)} & {f(a.mean())} & {f(a.min())} to {f(a.max())} & {len(b)} & {f(b.mean())} & {f(b.min())} to {f(b.max())} \\\\"); open(O + "tabX7.tex", "w").write("\n".join(L)); print("\n".join(L))

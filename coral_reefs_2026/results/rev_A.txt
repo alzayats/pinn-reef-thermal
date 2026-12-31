@@ -1,0 +1,15 @@
+extra shallow-deep, heat minus ordinary              mean 0.37 t[0.10, 0.64] median 0.28 reefs 9 (+9) boot [0.19, 0.64] summers 45/49
+{'davies_reef': 0.1, 'east_cay': 0.13, 'kelso_reef': 0.57, 'lagoon_reef': 0.46, 'myrmidon_reef': 0.32, 'raine_island': 0.28, 'rib_reef': 1.19, 'sand_bank_no7': 0.24, 'turner_cay': 0.06} leave one out {'davies_reef': np.float64(0.41), 'east_cay': np.float64(0.4), 'kelso_reef': np.float64(0.35), 'lagoon_reef': np.float64(0.36), 'myrmidon_reef': np.float64(0.38), 'raine_island': np.float64(0.38), 'rib_reef': np.float64(0.27), 'sand_bank_no7': np.float64(0.39), 'turner_cay': np.float64(0.41)} without Rib mean 0.27 t[0.12, 0.42] median 0.26 reefs 8 (+8) Wilcoxon p 0.0039
+summers per reef {'davies_reef': 10, 'east_cay': 7, 'kelso_reef': 5, 'lagoon_reef': 6, 'myrmidon_reef': 11, 'raine_island': 3, 'rib_reef': 2, 'sand_bank_no7': 3, 'turner_cay': 2}
+sh itself, heat minus ordinary                       mean 1.47 t[1.25, 1.69] median 1.58 reefs 9 (+9) boot [1.26, 1.66] summers 49/49
+dp itself, heat minus ordinary                       mean 1.10 t[0.77, 1.43] median 1.01 reefs 9 (+9) boot [0.82, 1.38] summers 49/49
+CRW_SST itself, heat minus ordinary                  mean 1.74 t[1.57, 1.91] median 1.80 reefs 9 (+9) boot [1.58, 1.89] summers 49/49
+hottest and coolest days ranked by satellite         mean 0.37 t[0.10, 0.64] median 0.28 reefs 9 (+9) boot [0.18, 0.65] summers 45/49
+hottest and coolest days ranked by shallow logger    mean 0.41 t[0.15, 0.67] median 0.38 reefs 9 (+9) boot [0.21, 0.67] summers 47/49
+hottest and coolest days ranked by mean of shallow and deep mean 0.24 t[0.04, 0.44] median 0.18 reefs 9 (+8) boot [0.10, 0.43] summers 46/49
+hottest and coolest days ranked by deep logger       mean 0.02 t[-0.10, 0.13] median 0.08 reefs 9 (+7) boot [-0.09, 0.11] summers 33/49
+same reefs in each band, heat days 8 {'0-3': -0.29, '6-10': -0.44, '15-26': -0.74}
+runs of days with deep >= 0.5 C cooler than shallow: n 331 median 2.0 90% 8.0 max 71
+heat days: deep >= 0.5 C cooler than shallow 0.34 deep >= MMM+1 0.14 shallow >= MMM+1 0.43 deep above MMM 0.81
+{'davies_reef': 0.4, 'east_cay': 0.31, 'kelso_reef': 0.0, 'lagoon_reef': 0.03, 'myrmidon_reef': 0.2, 'raine_island': 0.0, 'rib_reef': 0.09, 'sand_bank_no7': 0.05, 'turner_cay': 0.19}
+bleaching minus other summers, same reefs mean 0.04 t[-0.03, 0.11] median 0.01 reefs 7 (+4)

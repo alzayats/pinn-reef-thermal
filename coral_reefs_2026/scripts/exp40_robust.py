@@ -7,7 +7,7 @@ def night(r):
     with contextlib.redirect_stdout(io.StringIO()):
         if r in e.OLD: h, S = e.original(); h = h[h.reef == r]
         else: h, _ = e.loggers(r, e.sat(r))
-    t = h.time + pd.Timedelta(hours=10); h = h.assign(day=t.dt.tz_localize(None).dt.floor("D"))[t.dt.hour < 6]; return h.groupby(["depth", "day"]).temperature.agg(T="mean", n="size").reset_index().query("n >= 5").assign(reef=r)
+    t = h.time + pd.Timedelta(hours=10); h = h.assign(day=t.dt.tz_localize(None).dt.floor("D"))[t.dt.hour < 6]; return x.drop_bad(h.groupby(["depth", "day"]).temperature.agg(T="mean", n="size").reset_index().query("n >= 5").assign(reef=r))
 def raw(r):   # no quality rule at all: AIMS's own flags only
     P = pd.read_csv(e.N + "depths.csv"); P = P[(P.key == r) & P.depth.between(.5, 30)]; import glob; nm = lambda s: s.replace("/", "_").replace(" ", "_"); H = pd.concat([pd.read_csv(f) for s in P.series.unique() for f in glob.glob(f"{e.N}hourly/{nm(s)}_[12]*.csv")]).merge(P[["deployment_id", "depth"]], on="deployment_id"); H["day"] = (pd.to_datetime(H.time, utc=True) + pd.Timedelta(hours=10)).dt.tz_localize(None).dt.floor("D"); return H.groupby(["depth", "day"]).temperature.agg(T="mean", n="size").reset_index().query("n >= 20").assign(reef=r)
 def extra(P, hot=None, months=False):

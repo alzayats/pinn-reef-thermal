@@ -1,0 +1,38 @@
+
+ Great Detached -11.725 144.075 MMM 28.43 spread 0.000 days 1308 0
+records per day 96.0 first/last valid {'GRDET_10m': ('2012-12-20', '2016-05-18'), 'GRDET_40m': ('2012-12-20', '2016-05-18'), 'GRDET_60m': ('2012-12-20', '2014-03-07'), 'GRDET_80m': ('2012-12-20', '2014-03-07'), 'GRDET_100m': ('2012-12-20', '2014-03-07')} warmest record of the day (index) 58.5
+winter logger minus satellite -0.09 -0.13 10 minus 40 0.04 276
+2013 days 132 ordinary 38 0.30  heat 20 0.71  increase 0.41 | on heat days logger-sat 10 m -0.77, 40 m -1.48; days at level 10 m 0 40 m 0 of all
+2014 days 151 ordinary 84 0.23  heat 2 0.59  increase 0.36 | on heat days logger-sat 10 m -1.20, 40 m -1.78; days at level 10 m 0 40 m 0 of all
+2015 days 151 ordinary 70 0.29  heat 9 0.92  increase 0.64 | on heat days logger-sat 10 m -0.99, 40 m -1.92; days at level 10 m 0 40 m 0 of all
+2016 days 152 ordinary 29 0.37  heat 60 0.73  increase 0.36 | on heat days logger-sat 10 m -0.45, 40 m -1.18; days at level 10 m 34 40 m 10 of all
+     GRDET_10m  GRDET_40m    sst     d
+day                                   
+1        28.73      28.16  29.01  0.57
+2        29.09      28.02  29.66  1.07
+3        29.62      29.05  30.02  0.57
+4        28.82      28.80  28.77  0.03
+12       28.25      27.75  28.36  0.50
+  peak DHW sst 12.2 2016-04-04 missing days 0
+  peak DHW GRDET_10m 6.5 2016-04-06 missing days 1
+  peak DHW GRDET_40m 1.7 2016-04-06 missing days 1
+  days when 40 m at heat-stress level 10 difference then 0.09 from 2016-03-28 00:00:00 to 2016-04-06 00:00:00
+
+ Tijou -13.075 143.975 MMM 28.47 spread 0.000 days 1308 0
+records per day 96.0 first/last valid {'TIJOU_10m': ('2012-12-20', '2016-05-18'), 'TIJOU_40m': ('2012-12-20', '2016-05-18'), 'TIJOU_60m': ('2012-12-20', '2014-03-07'), 'TIJOU_80m': ('2012-12-20', '2014-03-07'), 'TIJOU_100m': ('2012-12-20', '2014-03-07')} warmest record of the day (index) 60.0
+winter logger minus satellite -0.03 -0.09 10 minus 40 0.06 276
+2013 days 132 ordinary 46 0.38  heat 17 0.83  increase 0.45 | on heat days logger-sat 10 m -0.48, 40 m -1.31; days at level 10 m 1 40 m 0 of all
+2014 days 151 ordinary 102 0.13  heat 0 nan  increase nan | on heat days logger-sat 10 m nan, 40 m nan; days at level 10 m 0 40 m 0 of all
+2015 days 151 ordinary 81 0.29  heat 5 0.71  increase 0.42 | on heat days logger-sat 10 m -0.69, 40 m -1.39; days at level 10 m 0 40 m 0 of all
+2016 days 152 ordinary 41 0.24  heat 54 0.67  increase 0.44 | on heat days logger-sat 10 m -0.41, 40 m -1.09; days at level 10 m 41 40 m 16 of all
+     TIJOU_10m  TIJOU_40m    sst     d
+day                                   
+1        28.82      28.11  29.07  0.71
+2        28.96      27.92  29.68  1.05
+3        29.71      29.20  29.95  0.51
+4        28.76      28.65  28.55  0.11
+12       28.07      27.77  28.25  0.30
+  peak DHW sst 10.9 2016-04-02 missing days 0
+  peak DHW TIJOU_10m 7.5 2016-04-04 missing days 1
+  peak DHW TIJOU_40m 2.6 2016-04-02 missing days 1
+  days when 40 m at heat-stress level 16 difference then 0.31 from 2016-02-28 00:00:00 to 2016-04-02 00:00:00

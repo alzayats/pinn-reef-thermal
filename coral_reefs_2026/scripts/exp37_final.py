@@ -1,4 +1,4 @@
-"""One-time test on the 7 locked reefs (rules: paper/revision/new_reef_test_protocol.md).   exp37_final.py PART rehearse|FINAL     PART = pinn_old|pinn_all|current|net_old|net_all|trees|ridge
+"""One-time test on the 7 locked reefs.   exp37_final.py PART rehearse|FINAL     PART = pinn_old|pinn_all|current|net_old|net_all|trees|ridge
 Trained on the 13 development reefs only; for each third of the summers, only the other two thirds are used, so tested reefs AND summers are unseen. 5 runs averaged.
 rehearse: three development reefs (group 0) play the locked ones. Each PART writes outputs/exp37/{what}_{PART}.npy and refuses to overwrite a FINAL file."""
 import os, sys, time; part, what = sys.argv[1], sys.argv[2]

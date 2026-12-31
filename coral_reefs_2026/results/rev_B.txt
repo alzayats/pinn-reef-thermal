@@ -1,0 +1,24 @@
+satellite threshold at all depths    sat 3.3 shallow 1.8 deep 0.6; reaching 4: 12 4 2; deep < shallow 34; deep >= sat 0 of 37; {'east_cay 2024': '5.0/4.3', 'myrmidon_reef 2024': '5.9/0.2', 'davies_reef 2020': '4.3/3.7', 'davies_reef 2022': '3.5/4.5', 'east_cay 2020': '3.2/1.8'}
+ordinary days, all months            sat 3.3 shallow 2.0 deep 1.2; reaching 4: 12 8 4; deep < shallow 28; deep >= sat 4 of 37; {'east_cay 2024': '6.7/6.5', 'myrmidon_reef 2024': '3.4/0.1', 'davies_reef 2020': '5.1/5.2', 'davies_reef 2022': '4.4/6.8', 'east_cay 2020': '4.7/3.5'}
+ordinary days, January-March         sat 3.3 shallow 1.9 deep 1.8; reaching 4: 12 8 8; deep < shallow 25; deep >= sat 7 of 37; {'east_cay 2024': '5.2/5.1', 'myrmidon_reef 2024': '2.3/0.0', 'davies_reef 2020': '5.1/5.2', 'davies_reef 2022': '4.4/6.8', 'east_cay 2020': '3.4/2.2'}
+all days, January-March              sat 3.3 shallow 3.0 deep 2.7; reaching 4: 12 13 13; deep < shallow 22; deep >= sat 13 of 37; {'east_cay 2024': '7.6/7.5', 'myrmidon_reef 2024': '4.6/1.1', 'davies_reef 2020': '5.8/5.7', 'davies_reef 2022': '4.7/7.4', 'east_cay 2020': '5.0/4.7'}
+all days, February                   sat 3.3 shallow 3.3 deep 3.5; reaching 4: 12 13 14; deep < shallow 21; deep >= sat 15 of 37; {'east_cay 2024': '7.0/7.5', 'myrmidon_reef 2024': '4.3/1.3', 'davies_reef 2020': '5.8/5.7', 'davies_reef 2022': '4.7/7.2', 'east_cay 2020': '4.9/4.7'}
+summers with >=1 by satellite 20 reefs                                   satellite 4.5 logger 4.4 n 141 reefs 20 logger higher 67
+summers with >=1 by satellite nine deep-logger reefs, all shallow days   satellite 3.6 logger 2.1 n 65 reefs 9 logger higher 13
+summers with >=1 by satellite nine, the paper's cases                    satellite 3.3 logger 1.8 n 37 reefs 9 logger higher 4
+summers with >=1 by satellite eleven other reefs                         satellite 5.3 logger 6.2 n 76 reefs 11 logger higher 54
+     by era {'2003-15': 'sat 2.5 log 3.1 n34', '2016-26': 'sat 5.5 log 5.4 n89', 'to 2002': 'sat 2.2 log 3.1 n18'}
+summers with >=1 by logger    20 reefs                                   satellite 4.4 logger 4.4 n 139 reefs 20 logger higher 92
+summers with >=1 by logger    nine deep-logger reefs, all shallow days   satellite 4.0 logger 2.8 n 48 reefs 9 logger higher 18
+summers with >=1 by logger    nine, the paper's cases                    satellite 3.9 logger 2.5 n 25 reefs 9 logger higher 4
+summers with >=1 by logger    eleven other reefs                         satellite 4.8 logger 5.7 n 91 reefs 11 logger higher 74
+     by era {'2003-15': 'sat 1.9 log 4.1 n35', '2016-26': 'sat 5.2 log 5.6 n89', 'to 2002': 'sat 2.0 log 4.4 n15'}
+summers with >=1 by either    20 reefs                                   satellite 4.0 logger 3.9 n 166 reefs 20 logger higher 92
+summers with >=1 by either    nine deep-logger reefs, all shallow days   satellite 3.4 logger 2.1 n 70 reefs 9 logger higher 18
+summers with >=1 by either    nine, the paper's cases                    satellite 3.3 logger 1.8 n 37 reefs 9 logger higher 4
+summers with >=1 by either    eleven other reefs                         satellite 4.6 logger 5.4 n 96 reefs 11 logger higher 74
+     by era {'2003-15': 'sat 2.1 log 3.3 n44', '2016-26': 'sat 5.0 log 5.1 n100', 'to 2002': 'sat 1.9 log 3.1 n22'}
+rank correlation of summers within reefs 0.79
+reef means of logger/satellite reef  davies_reef  east_cay  geoffrey_bay  havannah_island  john_brewer  kelso_reef  lagoon_reef  myrmidon_reef  north_keppel_island  one_tree_island  pandora_reef  peak_island  pelican_island  raine_island  rib_reef  sand_bank_no7  shute_and_tancred_islands  snapper_island_north  turner_cay  tydeman_cay
+sat           2.7       3.3           3.7              6.7          2.9         2.7          3.5            3.3                  4.1              6.2           4.2          4.9             4.3           3.0       3.2            6.7                        4.6                   3.1         2.5          5.4
+log           2.3       2.4           7.4              6.2          3.1         2.2          1.7            3.2                  4.5              4.1           4.5          7.3             6.2           0.5       3.1            1.4                        6.8                   7.7         1.8          1.6

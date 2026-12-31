@@ -1,0 +1,46 @@
+               summers  ordinary  heat  extra  positive
+pair   site                                            
+10-20  GBRMYR        1      0.02  0.07   0.04         1
+10-30  GBRMYR        1      0.08  0.27   0.19         1
+10-40  GBRMYR        1      0.26  0.65   0.39         1
+       grdet         3      0.32  0.79   0.47         3
+       tijou         3      0.30  0.74   0.43         3
+20-30  GBRCCH        3      0.08  0.14   0.06         3
+       GBRHIS        4      0.07  0.26   0.19         3
+       GBRMYR        4      0.04  0.37   0.33         4
+       GBROTE        5      0.29  0.61   0.32         4
+       GBRPPS        8      0.16  0.72   0.56         8
+20-40  GBRCCH        3      0.22  0.27   0.06         3
+       GBRHIS        4      0.20  0.74   0.54         3
+       GBRMYR        3      0.14  0.86   0.72         3
+       GBROTE        5      0.63  1.28   0.66         4
+       GBRPPS       13      0.40  1.83   1.43        13
+sst-20 GBRCCH        3      0.08  0.45   0.37         3
+       GBRHIS        6      0.12  0.33   0.21         4
+       GBRMYR        5      0.09  0.59   0.50         5
+       GBROTE        5      0.33  0.71   0.38         3
+       GBRPPS       13      0.12  0.96   0.84        13
+sst-40 GBRCCH        6      0.25  0.74   0.48         6
+       GBRHIS        4      0.34  1.04   0.70         3
+       GBRMYR        9      0.16  1.78   1.62         9
+       GBROTE        6      0.95  2.05   1.10         5
+       GBRPPS       13      0.51  2.79   2.27        13
+       grdet         3      0.37  1.52   1.16         3
+       tijou         3      0.33  1.26   0.93         3
+
+shallow reef loggers minus mooring at depth, satellite pixel of the mooring
+rib_reef         GBRPPS 20 m: ordinary 0.00 heat 1.04 extra 1.04, larger in 8/9, summers [2012, 2013, 2015, 2016, 2017, 2020, 2022, 2023, 2024]
+rib_reef         GBRPPS 30 m: ordinary 0.17 heat 1.72 extra 1.55, larger in 5/5, summers [2012, 2013, 2015, 2016, 2017]
+rib_reef         GBRPPS 40 m: ordinary 0.49 heat 3.23 extra 2.74, larger in 9/9, summers [2012, 2013, 2015, 2016, 2017, 2020, 2022, 2023, 2024]
+kelso_reef       GBRPPS 20 m: ordinary 0.03 heat 0.89 extra 0.86, larger in 9/9, summers [2010, 2011, 2012, 2013, 2015, 2020, 2022, 2023, 2024]
+kelso_reef       GBRPPS 30 m: ordinary 0.26 heat 1.97 extra 1.71, larger in 5/5, summers [2010, 2011, 2012, 2013, 2015]
+kelso_reef       GBRPPS 40 m: ordinary 0.39 heat 2.91 extra 2.51, larger in 9/9, summers [2010, 2011, 2012, 2013, 2015, 2020, 2022, 2023, 2024]
+myrmidon_reef    GBRMYR 20 m: ordinary -0.10 heat 0.28 extra 0.38, larger in 3/3, summers [2011, 2013, 2015]
+myrmidon_reef    GBRMYR 30 m: ordinary -0.10 heat 0.95 extra 1.05, larger in 5/5, summers [2012, 2013, 2015, 2024, 2025]
+myrmidon_reef    GBRMYR 40 m: ordinary 0.07 heat 1.96 extra 1.89, larger in 4/4, summers [2015, 2020, 2024, 2025]
+myrmidon_reef    GBRPPS 20 m: ordinary 0.04 heat 0.86 extra 0.82, larger in 6/6, summers [2011, 2012, 2015, 2020, 2024, 2025]
+myrmidon_reef    GBRPPS 30 m: ordinary 0.01 heat 1.53 extra 1.52, larger in 3/3, summers [2011, 2012, 2015]
+myrmidon_reef    GBRPPS 40 m: ordinary 0.45 heat 2.98 extra 2.53, larger in 6/6, summers [2011, 2012, 2015, 2020, 2024, 2025]
+one_tree_island  GBROTE 20 m: ordinary -0.00 heat 0.29 extra 0.29, larger in 2/3, summers [2017, 2020, 2024]
+one_tree_island  GBROTE 30 m: ordinary 0.34 heat 0.86 extra 0.53, larger in 1/3, summers [2017, 2020, 2024]
+one_tree_island  GBROTE 40 m: ordinary 0.72 heat 1.51 extra 0.79, larger in 2/3, summers [2017, 2020, 2024]
